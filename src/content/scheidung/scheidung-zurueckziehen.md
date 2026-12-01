@@ -1,66 +1,50 @@
 ---
 title: Kann man eine Scheidung zurückziehen?
 seo_title: Scheidung zurückziehen in Österreich: Geht das?
-description: Kann man eine Scheidung in Österreich zurückziehen? Was bei Antrag und Klage gilt, ab wann es zu spät ist und welche Alternativen es zum Rückzug gibt.
+description: Kann man eine Scheidung in Österreich zurückziehen? Was bei Antrag und Klage gilt, ab wann es zu spät ist und welche Alternativen es gibt.
 slug: scheidung-zurueckziehen
 hub: scheidung
-short_answer: Ja, unter bestimmten Voraussetzungen. Bei der einvernehmlichen Scheidung kann ein Ehegatte seinen Antrag grundsätzlich zurücknehmen, solange der Scheidungsbeschluss nicht rechtskräftig ist. Eine Scheidungsklage kann ohne Zustimmung des anderen nur bis zum Beginn der ersten mündlichen Verhandlung zurückgezogen werden. Ist die Scheidung rechtskräftig, ist ein Rückzug nicht mehr möglich.
+short_answer: Einen Antrag auf einvernehmliche Scheidung kannst du grundsätzlich bis zur Rechtskraft zurücknehmen. Eine Klage kannst du ohne Zustimmung des anderen nur bis zur ersten Verhandlung zurückziehen.
+key_points: Einen gemeinsamen Antrag kannst du bis zur Rechtskraft zurücknehmen | Eine Klage geht ohne Zustimmung nur bis zur ersten Verhandlung zurück | Eine rechtskräftige Scheidung ist endgültig
 keywords: Scheidung zurückziehen, Scheidungsantrag zurückziehen, Scheidungsklage zurückziehen, Scheidung rückgängig machen, Scheidung abbrechen, Rechtsmittelverzicht Scheidung
-member_teaser: Entscheidungshilfe zum Rechtsmittelverzicht am Scheidungstermin und wann du dir Bedenkzeit nehmen solltest | Wenn-dann-Szenarien für überraschende Änderungen und Zweifel kurz vor oder beim Termin | Wie du in einem strittigen Verfahren eine Pause oder Einigung ansprichst
+member_teaser: Entscheidungshilfe zum Rechtsmittelverzicht und zur Bedenkzeit | Wenn-dann-Szenarien für Zweifel und Überraschungen am Termin | So sprichst du im Streitverfahren Pause oder Einigung an
 member_module: modul-scheidung
 related: einvernehmliche-scheidung, strittige-scheidung, scheidung-oesterreich-ablauf, mediation-scheidung, emotionen-kontrollieren-scheidung
 ---
 
-Manchmal kommen Zweifel spät: Ein Gespräch verändert die Lage, ihr wollt der Ehe noch eine Chance geben, oder dir wird klar, dass die Vereinbarung nicht passt. Dann stellt sich die Frage, ob man eine bereits eingereichte Scheidung wieder zurückziehen kann. Die Antwort hängt davon ab, welchen Scheidungsweg ihr gewählt habt und wie weit das Verfahren fortgeschritten ist.
+Manchmal kommen Zweifel spät. **Ob du die Scheidung zurückziehen kannst, hängt vom Weg und vom Stand des Verfahrens ab.**
 
-## Kann man einen Antrag auf einvernehmliche Scheidung zurückziehen?
+## Einvernehmliche Scheidung: Bis wann geht es?
 
-Bei der [einvernehmlichen Scheidung](@einvernehmliche-scheidung) setzt das Gericht voraus, dass beide die Scheidung wollen. Zieht einer von euch den Antrag zurück, fehlt diese Voraussetzung. Grundsätzlich ist eine Rücknahme bis zur Rechtskraft des Scheidungsbeschlusses möglich.
+Für die [einvernehmliche Scheidung](@einvernehmliche-scheidung) müsst ihr beide die Scheidung wollen. Zieht einer den Antrag zurück, fehlt das. Das geht grundsätzlich bis zur Rechtskraft.
 
-Entscheidend ist deshalb der Rechtsmittelverzicht am Scheidungstermin: Verzichtet ihr beide nach dem Beschluss auf Rechtsmittel, wird die Scheidung sofort rechtskräftig. Ab diesem Moment kann sie nicht mehr zurückgezogen werden. Verzichtet ihr nicht, wird der Beschluss erst nach Ablauf der Rechtsmittelfrist rechtskräftig. Diese Bedenkzeit kann sinnvoll sein, wenn du unsicher bist. Sie verlängert aber auch die Zeit der Ungewissheit für beide.
+**Entscheidend ist ein Moment am Termin.** Das Gericht fragt, ob ihr auf Rechtsmittel verzichtet. Rechtsmittel heißt: die Entscheidung anfechten. Verzichtet ihr beide, ist die Scheidung sofort rechtskräftig. Dann gibt es kein Zurück mehr. Ohne Verzicht habt ihr Bedenkzeit bis zum Ende der Frist.
 
-Was mit dem Scheidungsvergleich passiert, wenn die Scheidung nicht zustande kommt, solltest du im Einzelfall rechtlich klären lassen. In der Regel wird der Vergleich für den Fall der Scheidung geschlossen.
+## Scheidungsklage: Bis wann geht es?
 
-## Kann man eine Scheidungsklage zurückziehen?
+Bei einer [strittigen Scheidung](@strittige-scheidung) gilt vereinfacht:
 
-Bei einer [strittigen Scheidung](@strittige-scheidung) gelten die Regeln der Zivilprozessordnung. Vereinfacht gesagt:
+- Bis zur ersten mündlichen Verhandlung geht der Rückzug ohne Zustimmung des anderen.
+- Danach geht er meist nur noch mit Zustimmung des anderen.
 
-- **Bis zum Beginn der ersten mündlichen Verhandlung** kann die Klage ohne Zustimmung des beklagten Ehegatten zurückgezogen werden.
-- **Danach** ist eine Rücknahme in der Regel nur mit Zustimmung des anderen möglich oder wenn gleichzeitig auf den Anspruch verzichtet wird.
+Lass dich vor einem Rückzug beraten.
 
-Hat der andere Ehegatte seinerseits Anträge gestellt – etwa auf Feststellung eines Verschuldens –, kann das die Lage zusätzlich beeinflussen. Lass dich daher vor einem Rückzug beraten.
+## Gibt es Alternativen?
 
-## Gibt es Alternativen zum Zurückziehen?
-
-Nicht immer ist ein endgültiger Rückzug die beste Lösung. Mögliche Alternativen:
-
-- **Ruhen des Verfahrens:** In einem strittigen Verfahren können die Parteien vereinbaren, dass das Verfahren vorerst ruht. Das schafft Zeit für Gespräche, ohne alles zu beenden.
-- **Termin verschieben:** Bei der einvernehmlichen Scheidung kann ein Termin verschoben werden, wenn noch Punkte offen sind.
-- **Mediation oder Paarberatung:** Wenn ihr klären wollt, ob die Ehe noch eine Chance hat, kann eine [Mediation](@mediation-scheidung) oder eine Paarberatung helfen.
-- **Umstieg auf eine Einigung:** Wenn nicht die Scheidung selbst, sondern nur der Streit belastet, kann ein Wechsel von der strittigen zur einvernehmlichen Scheidung sinnvoll sein.
-
-## Kann man eine rechtskräftige Scheidung rückgängig machen?
-
-Nein. Ist die Scheidung rechtskräftig, ist die Ehe aufgelöst. Wenn ihr wieder zusammenkommt, müsstet ihr erneut heiraten. Nur in sehr seltenen Ausnahmefällen kommen außerordentliche Rechtsbehelfe in Betracht, etwa wenn schwerwiegende Verfahrensmängel vorliegen. Darauf solltest du dich nicht verlassen.
-
-## Worauf es in der Praxis ankommt
-
-Zweifel kurz vor dem Ziel sind menschlich und nicht automatisch ein Zeichen, dass die Entscheidung falsch war. Wichtig ist, nicht unter Druck zu handeln – weder beim Rechtsmittelverzicht noch beim Rückzug. Hilfreich ist es, deine [Emotionen in der Scheidung](@emotionen-kontrollieren-scheidung) bewusst wahrzunehmen, bevor du entscheidest. Im Modul „Dein Scheidungsfahrplan“ findest du eine Entscheidungshilfe zum Rechtsmittelverzicht, Wenn-dann-Szenarien für überraschende Wendungen am Termin und Hinweise, wie du in einem strittigen Verfahren eine Pause oder Einigung ansprichst.
+- den Termin verschieben, wenn noch Punkte offen sind
+- das strittige Verfahren ruhen lassen
+- eine [Mediation](@mediation-scheidung) oder Paarberatung
 
 ## Häufige Fragen
 
-### Kann mein Partner die einvernehmliche Scheidung noch beim Termin platzen lassen?
+### Kann man eine rechtskräftige Scheidung rückgängig machen?
 
-Ja. Wenn einer von euch beim Termin die Scheidung nicht mehr will oder dem Vergleich nicht zustimmt, kann das Gericht nicht nach § 55a EheG scheiden.
+Nein, die Ehe ist dann aufgelöst. Wollt ihr wieder ein Ehepaar sein, müsst ihr neu heiraten.
 
-### Kostet das Zurückziehen der Scheidung Geld?
+### Kann mein Partner den Termin noch platzen lassen?
 
-Bereits angefallene Gerichtsgebühren werden in der Regel nicht oder nicht vollständig erstattet. Bei einer Klage können außerdem Kostenersatzpflichten gegenüber der Gegenseite entstehen.
+Ja. Will einer am Termin nicht mehr, gibt es keine einvernehmliche Scheidung. Das gilt auch, wenn einer dem Vergleich nicht zustimmt.
 
-### Kann ich später erneut die Scheidung beantragen?
+### Kann ich später neu einreichen?
 
-Ja. Ein Rückzug hindert dich nicht daran, später neuerlich einen Antrag zu stellen oder eine Klage einzubringen, sofern die Voraussetzungen dann vorliegen. Bei Verschuldensgründen sind aber Fristen zu beachten.
-
-### Soll ich auf Rechtsmittel verzichten?
-
-Ein beiderseitiger Rechtsmittelverzicht macht die Scheidung sofort rechtskräftig. Das ist sinnvoll, wenn ihr euch sicher seid. Bei Zweifeln kannst du darauf verzichten, den Verzicht zu erklären, und die Rechtsmittelfrist abwarten.
+Ja, wenn die Voraussetzungen dann vorliegen. Bei Verschuldensgründen gelten aber Fristen.

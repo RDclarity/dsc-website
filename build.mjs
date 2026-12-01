@@ -36,36 +36,36 @@ const euro = (n) => `${n.toLocaleString('de-AT')} €`;
 const HUBS = [
   { slug: 'vorbereitung', title: 'Vorbereitung & Fehler vermeiden', nav: 'Vorbereitung',
     icon: 'compass', module: 'modul-vorbereitung',
-    lede: 'Was du klären solltest, bevor es ernst wird – und welche Fehler dir später im Verfahren schaden können.',
-    intro: 'Die Wochen vor einer Trennung entscheiden oft mehr als das Verfahren selbst. Hier findest du Antworten darauf, wie du dich vorbereitest, wie du mit deinem Ex-Partner kommunizierst und wie du auch unter Druck ruhig bleibst.' },
+    lede: 'Was du vorher klären solltest. Und welche Fehler du vermeiden musst.',
+    intro: 'Die ersten Wochen sind entscheidend. Hier liest du, wie du dich gut vorbereitest und ruhig bleibst.' },
   { slug: 'scheidung', title: 'Scheidung in Österreich', nav: 'Scheidung',
     icon: 'scale', module: 'modul-scheidung',
-    lede: 'Arten der Scheidung, Ablauf, Dauer, Kosten und was im Scheidungsvergleich stehen muss.',
-    intro: 'Einvernehmlich oder strittig, mit oder ohne Anwalt: Hier erfährst du, wie eine Scheidung in Österreich abläuft, welche Voraussetzungen gelten und worauf es beim Scheidungsvergleich ankommt.' },
+    lede: 'Wie eine Scheidung abläuft, was sie kostet und wie lange sie dauert.',
+    intro: 'Einvernehmlich oder strittig? Hier liest du kurz und einfach, wie eine Scheidung in Österreich abläuft.' },
   { slug: 'kinder', title: 'Kinder durch die Trennung begleiten', nav: 'Kinder',
     icon: 'heart', module: 'modul-kinder',
-    lede: 'Wie du deinen Kindern die Trennung erklärst, was sie in jedem Alter brauchen und wie zwei Zuhause gelingen.',
-    intro: 'Kinder spüren jede Spannung zwischen ihren Eltern. Hier findest du Antworten darauf, wie du sie gut durch die Trennung begleitest – vom ersten Gespräch bis zum Alltag in zwei Zuhause.' },
+    lede: 'Wie du es deinen Kindern sagst. Und was sie jetzt brauchen.',
+    intro: 'Kinder spüren jeden Streit. Hier liest du, wie du sie gut durch die Trennung begleitest.' },
   { slug: 'obsorge', title: 'Obsorge', nav: 'Obsorge',
     icon: 'shield', module: 'modul-obsorge',
-    lede: 'Gemeinsame oder alleinige Obsorge, hauptsächlicher Aufenthalt, Doppelresidenz und das Obsorgeverfahren.',
-    intro: 'Die Obsorge (in Deutschland: Sorgerecht) regelt, wer für das Kind entscheidet, es pflegt und vertritt. Hier erfährst du, wie das österreichische Recht die Obsorge nach einer Trennung regelt und wie ein Obsorgeverfahren abläuft.' },
+    lede: 'Wer für das Kind entscheidet. Und bei wem es wohnt.',
+    intro: 'Obsorge heißt: Wer für das Kind sorgt und entscheidet. In Deutschland sagt man Sorgerecht. Hier liest du, was nach einer Trennung gilt.' },
   { slug: 'kontaktrecht', title: 'Kontaktrecht', nav: 'Kontaktrecht',
     icon: 'calendar', module: 'modul-kontaktrecht',
-    lede: 'Wie oft der andere Elternteil das Kind sieht, wie Ferien geregelt werden und was bei Verweigerung hilft.',
-    intro: 'Das Kontaktrecht (früher: Besuchsrecht) ist ein Recht des Kindes auf beide Eltern. Hier findest du Antworten zu Regelungen nach Alter, Ferien und Feiertagen, Besuchsbegleitung und was tun, wenn Kontakte nicht klappen.' },
+    lede: 'Wie oft das Kind den anderen Elternteil sieht. Und was hilft, wenn es Streit gibt.',
+    intro: 'Das Kind hat ein Recht auf beide Eltern. Früher hieß das Besuchsrecht. Hier liest du, wie Kontakte geregelt werden.' },
   { slug: 'unterhalt', title: 'Unterhalt', nav: 'Unterhalt',
     icon: 'coins', module: 'modul-unterhalt',
-    lede: 'Kindesunterhalt berechnen, Sonderbedarf, Unterhaltsvorschuss und Ehegattenunterhalt.',
-    intro: 'Unterhalt ist eines der häufigsten Streitthemen nach einer Trennung. Hier erfährst du, wie Kindesunterhalt in Österreich berechnet wird, was zum Einkommen zählt und wann Ehegattenunterhalt zusteht.' },
+    lede: 'Wie viel Unterhalt das Kind bekommt. Und wer was zahlt.',
+    intro: 'Unterhalt sorgt oft für Streit. Hier liest du einfach erklärt, wie er berechnet wird.' },
   { slug: 'vermoegen', title: 'Vermögen, Wohnung & Finanzen', nav: 'Vermögen',
     icon: 'home', module: 'modul-vermoegen',
-    lede: 'Vermögensaufteilung, Ehewohnung, Haus und Kredit, Schulden, Pension und Ehevertrag.',
-    intro: 'Bei einer Scheidung werden das eheliche Gebrauchsvermögen und die ehelichen Ersparnisse aufgeteilt. Hier findest du Antworten dazu, was aufgeteilt wird, was nicht – und was mit Wohnung, Haus und Kredit passiert.' },
+    lede: 'Wer die Wohnung bekommt. Und wie das Vermögen aufgeteilt wird.',
+    intro: 'Bei der Scheidung wird das gemeinsame Vermögen aufgeteilt. Hier liest du, was dazugehört und was nicht.' },
   { slug: 'verfahren', title: 'Gericht, Verfahren & Beteiligte', nav: 'Verfahren',
     icon: 'building', module: 'modul-verfahren',
-    lede: 'Familiengerichtshilfe, Gutachten, Kinderbeistand, Jugendamt, Mediation und der erste Gerichtstermin.',
-    intro: 'Im Familienverfahren triffst du auf viele Beteiligte. Hier erfährst du, wer welche Rolle hat, was bei Terminen mit Familiengerichtshilfe und Gutachter:innen passiert und wie ein Verfahren abläuft.' },
+    lede: 'Wer im Verfahren mitredet. Und was bei Terminen passiert.',
+    intro: 'Gericht, Familiengerichtshilfe, Gutachten: Hier liest du, wer welche Rolle hat und was auf dich zukommt.' },
 ];
 const HUB = Object.fromEntries(HUBS.map((h) => [h.slug, h]));
 
@@ -111,6 +111,7 @@ function loadArticles() {
       out.push({
         ...data, slug, hub: hub.slug, body,
         url: `wissen/${hub.slug}/${slug}/`,
+        key_points: (data.key_points || '').split('|').map((s) => s.trim()).filter(Boolean),
         teaser: (data.member_teaser || '').split('|').map((s) => s.trim()).filter(Boolean),
         related: (data.related || '').split(',').map((s) => s.trim()).filter(Boolean),
         keywords: (data.keywords || '').split(',').map((s) => s.trim()).filter(Boolean),
@@ -278,7 +279,7 @@ function footer(r) {
 </footer>`;
 }
 
-function ctaBand(r, { title = 'Du musst da nicht allein durch.', text = 'Im Mitgliederbereich bekommst du Videos, Schritt-für-Schritt-Anleitungen, Checklisten und Formulierungshilfen zu allen Themen rund um Scheidung, Obsorge, Kontaktrecht, Unterhalt und Vermögen.' } = {}) {
+function ctaBand(r, { title = 'Du musst da nicht allein durch.', text = 'Im Mitgliederbereich bekommst du Videos, einfache Anleitungen und Checklisten zu allen Themen.' } = {}) {
   return `<section class="cta-band">
   <div class="wrap cta-inner">
     <div>
@@ -336,7 +337,7 @@ function buildArticle(a) {
   <div class="member-box-head">
     <span class="lock-badge">${icon('lock')} Mitgliederbereich</span>
     <h2 class="member-box-title">Im Mitgliederbereich: ${esc(modTitle)}</h2>
-    <p>Hier liest du, worauf es ankommt. Wie du konkret vorgehst, zeigen wir dir im Mitgliederbereich – mit Videos und Schritt-für-Schritt-Lektionen.</p>
+    <p>Hier liest du nur das Wichtigste. Alles Weitere zeigen wir dir im Mitgliederbereich: mit Videos und einfachen Schritt-für-Schritt-Anleitungen.</p>
   </div>
   <ul class="locked-list">${(a.teaser.length ? a.teaser : ['Schritt-für-Schritt-Anleitung', 'Checklisten', 'Formulierungshilfen']).map((t) => `<li>${icon('lock')}<span>${esc(t)}</span></li>`).join('')}</ul>
   <div class="member-box-foot">
@@ -383,8 +384,8 @@ function buildArticle(a) {
 <div class="wrap article-layout">
   <article class="article">
     <div class="short-answer">
-      <span class="short-label">Kurz gesagt</span>
-      <p>${esc(a.short_answer || '')}</p>
+      <span class="short-label">Das Wichtigste</span>
+      ${a.key_points.length ? `<ul class="key-points">${a.key_points.map((k) => `<li>${icon('check')}<span>${esc(k)}</span></li>`).join('')}</ul>` : `<p>${esc(a.short_answer || '')}</p>`}
     </div>
     <div class="prose">
 ${html}
@@ -511,12 +512,12 @@ function priceCard(r) {
   return `<div class="price-card">
   <span class="lock-badge">${icon('lock')} Mitgliederbereich</span>
   <div class="price"><strong>${euro(SITE.price)}</strong><span>/ Monat</span></div>
-  <p class="price-sub">Mindestlaufzeit ${SITE.minMonths} Monate (${euro(MIN_TOTAL)} gesamt), danach monatlich kündbar. Preis inkl. USt.</p>
+  <p class="price-sub">Mindestens ${SITE.minMonths} Monate (${euro(MIN_TOTAL)} gesamt). Danach monatlich kündbar. Inkl. USt.</p>
   <ul class="check-list">
-    <li>${icon('check')}Videos zu allen Themen: Scheidung, Obsorge, Kontaktrecht, Unterhalt, Vermögen</li>
-    <li>${icon('check')}${outline.length || 8} Module mit Schritt-für-Schritt-Lektionen</li>
-    <li>${icon('check')}Checklisten, Vorlagen und wörtliche Formulierungshilfen</li>
-    <li>${icon('check')}Vorbereitung auf Familiengerichtshilfe, Gutachten und Gericht</li>
+    <li>${icon('check')}Videos zu allen Themen</li>
+    <li>${icon('check')}${outline.length || 8} Module, Schritt für Schritt</li>
+    <li>${icon('check')}Checklisten und fertige Sätze</li>
+    <li>${icon('check')}Vorbereitung auf Gericht und Gespräche</li>
     <li>${icon('check')}Laufend neue Inhalte</li>
   </ul>
   <a class="btn btn-primary btn-block btn-lg" href="${r}mitglieder/?start=checkout">Jetzt Mitglied werden</a>
@@ -528,12 +529,12 @@ function buildMembership() {
   const p = 'mitgliedschaft/';
   const r = relRoot(p);
   const faq = [
-    ['Was bekomme ich im Mitgliederbereich?', `Videos und Lektionen zu allen Themen rund um Scheidung und Kinder: Vorbereitung, Scheidungsablauf, Kinder begleiten, Obsorge, Kontaktrecht, Unterhalt, Vermögensaufteilung sowie Gericht und Verfahren. Dazu Checklisten, Vorlagen und Formulierungshilfen, die du direkt verwenden kannst.`],
-    ['Was kostet die Mitgliedschaft?', `${euro(SITE.price)} pro Monat inkl. USt. Die Mindestlaufzeit beträgt ${SITE.minMonths} Monate (${euro(MIN_TOTAL)} gesamt). Danach ist die Mitgliedschaft monatlich kündbar.`],
-    ['Warum gibt es eine Mindestlaufzeit?', 'Trennung, Scheidung und Obsorgeverfahren dauern meist mehrere Monate. Die Inhalte sind so aufgebaut, dass sie dich durch diese ganze Phase begleiten – nicht nur durch einen Abend.'],
-    ['Wie kündige ich?', `Direkt im Mitgliederbereich unter „Mein Konto“. Die Kündigung wird frühestens zum Ende der Mindestlaufzeit wirksam, danach jeweils zum Ende des laufenden Monats.`],
-    ['Ist das eine Rechtsberatung?', 'Nein. Der Mitgliederbereich vermittelt Wissen, Strategien und Werkzeuge für den Umgang mit Trennung, Scheidung und Obsorge. Er ersetzt keine anwaltliche Beratung in deinem konkreten Fall.'],
-    ['Erfährt jemand von meiner Mitgliedschaft?', 'Nein. Deine Mitgliedschaft und deine Daten werden vertraulich behandelt und nicht an Dritte weitergegeben – auch nicht an den anderen Elternteil.'],
+    ['Was bekomme ich?', 'Videos und einfache Anleitungen zu allen Themen: Scheidung, Kinder, Obsorge, Kontaktrecht, Unterhalt, Vermögen und Gericht. Dazu Checklisten und Sätze, die du direkt verwenden kannst.'],
+    ['Was kostet das?', `${euro(SITE.price)} pro Monat. Du bleibst mindestens ${SITE.minMonths} Monate dabei. Danach kannst du jeden Monat kündigen.`],
+    ['Warum mindestens 3 Monate?', 'Eine Scheidung dauert meist mehrere Monate. Wir begleiten dich durch die ganze Zeit.'],
+    ['Wie kündige ich?', 'Mit einem Klick unter „Mein Konto“. Die Kündigung gilt frühestens nach 3 Monaten.'],
+    ['Ist das eine Rechtsberatung?', 'Nein. Wir zeigen dir, wie du vorgehst. Für deinen konkreten Fall brauchst du eine Anwältin oder einen Anwalt.'],
+    ['Erfährt jemand davon?', 'Nein. Alles bleibt vertraulich. Auch der andere Elternteil erfährt nichts.'],
   ];
   const ld = [
     { '@context': 'https://schema.org', '@type': 'Product', name: 'DSC Mitgliedschaft', description: 'Mitgliederbereich mit Videos, Lektionen, Checklisten und Formulierungshilfen zu Scheidung, Obsorge, Kontaktrecht, Unterhalt und Vermögensaufteilung in Österreich.',
@@ -546,8 +547,8 @@ function buildMembership() {
   <div class="wrap membership-hero-grid">
     <div>
       <span class="eyebrow">Mitgliedschaft</span>
-      <h1>Alles, was du vor und während der Scheidung wissen musst. An einem Ort.</h1>
-      <p class="lede">Unsere Wissensseiten erklären, was rechtlich gilt. Im Mitgliederbereich zeigen wir dir, wie du durchkommst: in Videos, Schritt-für-Schritt-Lektionen, Checklisten und Formulierungen, die du sofort verwenden kannst.</p>
+      <h1>Alles, was du für die Scheidung wissen musst.</h1>
+      <p class="lede">Öffentlich steht nur das Wichtigste. Hier bekommst du alles: Videos, einfache Anleitungen, Checklisten und Sätze, die du sofort verwenden kannst.</p>
       <ul class="hero-points">
         <li>${icon('play')}Videos zu jedem Thema – von der Trennung bis zum Obsorgeverfahren</li>
         <li>${icon('list')}Checklisten und Vorlagen für jede Phase</li>
@@ -562,7 +563,7 @@ function buildMembership() {
     <div class="section-head">
       <span class="eyebrow">Inhalte</span>
       <h2>${outline.length || 8} Module, die dich durch jede Phase führen</h2>
-      <p class="lede">Von den ersten Überlegungen bis zum Gerichtstermin. Jede Lektion verbindet Video, Erklärung und konkrete Werkzeuge.</p>
+      <p class="lede">Vom ersten Gedanken bis zum Gerichtstermin. Jede Lektion: Video, kurze Erklärung, Checkliste.</p>
     </div>
     ${outlineHtml(r)}
   </div>
@@ -571,16 +572,16 @@ function buildMembership() {
   <div class="wrap compare">
     <div class="compare-col">
       <h3>Öffentliche Wissensseiten</h3>
-      <p>Was sagt das Gesetz? Wie läuft das ab? Worauf kommt es an?</p>
+      <p>Das Wichtigste in Kürze.</p>
       <ul class="check-list muted">
-        <li>${icon('check')}Rechtliche Grundlagen verständlich erklärt</li>
-        <li>${icon('check')}Ablauf von Verfahren im Überblick</li>
+        <li>${icon('check')}Kurze Antworten</li>
+        <li>${icon('check')}Das Wichtigste in 3 Punkten</li>
         <li>${icon('check')}Antworten auf ${articles.length} häufige Fragen</li>
       </ul>
     </div>
     <div class="compare-col compare-col-strong">
       <h3>Mitgliederbereich</h3>
-      <p>Wie gehe ich konkret vor – und was sage ich wann?</p>
+      <p>Was tue ich konkret? Und was sage ich?</p>
       <ul class="check-list">
         <li>${icon('check')}Videos und Schritt-für-Schritt-Anleitungen</li>
         <li>${icon('check')}Vorbereitung auf Familiengerichtshilfe und Gutachten</li>
@@ -608,10 +609,10 @@ function buildHome() {
   const featured = ['obsorge-nach-scheidung', 'kindern-trennung-erklaeren', 'kindesunterhalt-berechnen', 'einvernehmliche-scheidung', 'kontaktrecht-oesterreich', 'vermoegensaufteilung-scheidung']
     .map((s) => bySlug[s]).filter(Boolean);
   const mistakes = [
-    ['Emotional statt überlegt reagieren', 'Nachrichten, Aussagen und Entscheidungen aus Wut oder Angst lassen sich später kaum zurücknehmen.'],
-    ['Kinder in den Konflikt ziehen', 'Kinder als Boten, Zeugen oder Verbündete – das belastet sie und wirkt sich im Obsorgeverfahren aus.'],
-    ['Ohne Plan ins Verfahren gehen', 'Wer nicht weiß, was Familiengerichtshilfe oder Gutachter:innen erwarten, wird überrollt.'],
-    ['Nichts dokumentieren', 'Absprachen, Kontakte, Ausgaben: Was nicht festgehalten ist, lässt sich später schwer belegen.'],
+    ['Aus Wut reagieren', 'Was du im Ärger schreibst, kannst du nicht zurücknehmen.'],
+    ['Kinder hineinziehen', 'Kinder sind keine Boten. Das schadet ihnen und dir im Verfahren.'],
+    ['Ohne Plan zum Termin', 'Wer nicht weiß, was kommt, wird überrollt.'],
+    ['Nichts aufschreiben', 'Was nicht notiert ist, kannst du später nicht belegen.'],
   ];
   const ld = [
     { '@context': 'https://schema.org', ...ORG, description: 'Wissen, Begleitung und Mitgliederbereich für Eltern vor und während Trennung, Scheidung und Obsorgeverfahren in Österreich.', areaServed: 'AT' },
@@ -622,7 +623,7 @@ function buildHome() {
     <div class="hero-copy">
       <span class="eyebrow">Für Mütter und Väter in Österreich</span>
       <h1>Trennung mit Kindern? <em>Du musst da nicht allein durch.</em></h1>
-      <p class="lede">Wir begleiten dich vor und während Scheidung und Obsorgeverfahren: mit verständlichem Wissen zu allen Fragen – und einem Mitgliederbereich, der dir Schritt für Schritt zeigt, wie du ruhig, klar und gut vorbereitet durchkommst.</p>
+      <p class="lede">Wir helfen dir vor und während Scheidung und Obsorge. Kurz, einfach und ehrlich. Damit du ruhig bleibst und gut durchkommst.</p>
       <div class="hero-actions">
         <a href="${r}mitgliedschaft/" class="btn btn-primary btn-lg">Mitglied werden ${icon('arrow')}</a>
         <a href="${r}wissen/" class="btn btn-ghost btn-lg">Kostenlos ins Wissen</a>
@@ -671,8 +672,8 @@ function buildHome() {
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Wissen</span>
-      <h2>Antworten auf alle Fragen rund um Scheidung und Kinder</h2>
-      <p class="lede">Verständlich erklärt, nach österreichischem Recht – von der ersten Überlegung bis zum Gerichtstermin.</p>
+      <h2>Antworten auf deine Fragen</h2>
+      <p class="lede">Kurz und einfach erklärt. Nach österreichischem Recht.</p>
     </div>
     <div class="hub-grid">${HUBS.map((h) => hubCard(r, h)).join('')}</div>
   </div>
@@ -682,8 +683,8 @@ function buildHome() {
   <div class="wrap split">
     <div>
       <span class="eyebrow">Die häufigsten Fehler</span>
-      <h2>Die meisten Fehler passieren in den ersten Wochen.</h2>
-      <p class="lede">Nicht aus Böswilligkeit, sondern aus Überforderung. Genau dann, wenn ein klarer Kopf am meisten zählt.</p>
+      <h2>Die meisten Fehler passieren am Anfang.</h2>
+      <p class="lede">Nicht aus Bosheit. Sondern weil man überfordert ist.</p>
       <a href="${r}wissen/vorbereitung/fehler-vor-scheidung/" class="text-link">Alle typischen Fehler ansehen ${icon('arrow')}</a>
     </div>
     <ol class="mistakes">${mistakes.map(([t, d], i) => `<li><span class="num">0${i + 1}</span><div><h3>${t}</h3><p>${d}</p></div></li>`).join('')}</ol>
@@ -694,8 +695,8 @@ function buildHome() {
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Mitgliederbereich</span>
-      <h2>Wissen ist der Anfang. Hier lernst du, wie du durchkommst.</h2>
-      <p class="lede">Videos und Lektionen zu allen Themen: Scheidung, Obsorge, Kontaktrecht, Unterhalt und Vermögensaufteilung – mit Checklisten, Vorlagen und Formulierungshilfen.</p>
+      <h2>Im Mitgliederbereich lernst du, wie du durchkommst.</h2>
+      <p class="lede">Videos und einfache Anleitungen zu allen Themen. Mit Checklisten und Sätzen, die du direkt verwenden kannst.</p>
     </div>
     <div class="member-split">
       ${outlineHtml(r, { compact: true })}
@@ -713,11 +714,11 @@ function buildHome() {
 
 <section class="section">
   <div class="wrap steps-wrap">
-    <div class="section-head"><span class="eyebrow">So funktioniert's</span><h2>In drei Schritten zu mehr Klarheit</h2></div>
+    <div class="section-head"><span class="eyebrow">So funktioniert's</span><h2>So einfach geht's</h2></div>
     <ol class="steps">
-      <li><span>1</span><h3>Verstehen</h3><p>Lies kostenlos nach, was rechtlich gilt und was dich erwartet.</p></li>
-      <li><span>2</span><h3>Vorbereiten</h3><p>Im Mitgliederbereich lernst du Schritt für Schritt, wie du vorgehst – mit Videos, Checklisten und Formulierungen.</p></li>
-      <li><span>3</span><h3>Ruhig durchgehen</h3><p>Du gehst klar und vorbereitet in Gespräche, Termine und das Verfahren. Bei Bedarf begleiten wir dich auch persönlich.</p></li>
+      <li><span>1</span><h3>Verstehen</h3><p>Lies kostenlos das Wichtigste nach.</p></li>
+      <li><span>2</span><h3>Vorbereiten</h3><p>Im Mitgliederbereich zeigen wir dir Schritt für Schritt, was du tun sollst.</p></li>
+      <li><span>3</span><h3>Ruhig bleiben</h3><p>Du gehst gut vorbereitet in jedes Gespräch und jeden Termin.</p></li>
     </ol>
   </div>
 </section>
@@ -727,11 +728,11 @@ function buildHome() {
     <div>
       <span class="eyebrow">Persönliche Begleitung</span>
       <h2>Lieber zuerst persönlich sprechen?</h2>
-      <p class="lede">Im kostenlosen Erstgespräch per Video-Call schauen wir gemeinsam, wo du stehst und welche Unterstützung dir hilft – vertraulich und unverbindlich.</p>
+      <p class="lede">Im kostenlosen Video-Gespräch schauen wir, wo du stehst. Vertraulich und unverbindlich.</p>
       <a href="${r}erstgespraech/" class="btn btn-primary">Erstgespräch anfragen ${icon('arrow')}</a>
     </div>
     <div class="quote-card">
-      <p>„Das Wichtigste in einer Trennung mit Kindern ist nicht, recht zu bekommen – sondern dass die Kinder gut durchkommen. Und du auch.“</p>
+      <p>„Es geht nicht darum, recht zu bekommen. Es geht darum, dass die Kinder gut durchkommen. Und du auch.“</p>
       <span>Grundsatz von DSC – Die Scheidungscommunity</span>
     </div>
   </div>

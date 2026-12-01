@@ -1,69 +1,54 @@
 ---
 title: Unterhalt bei Doppelresidenz und viel Betreuung: Was gilt?
 seo_title: Unterhalt bei Doppelresidenz & Wechselmodell
-description: Unterhalt bei Doppelresidenz in Österreich: Wie ausgedehnte Betreuung und Wechselmodell den Kindesunterhalt verändern und wann noch Geld fließt.
+description: Unterhalt bei Doppelresidenz einfach erklärt: Wann viel Betreuung den Kindesunterhalt senkt und wann bei 50:50 trotzdem noch Geld fließt.
 slug: unterhalt-bei-doppelresidenz
 hub: unterhalt
-short_answer: Betreut der zahlende Elternteil das Kind deutlich mehr als bei einem üblichen Kontaktrecht, kann der Geldunterhalt nach der Rechtsprechung des OGH reduziert werden. Bei annähernd gleichteiliger Betreuung (Doppelresidenz) und ähnlichem Einkommen kann der Geldunterhalt ganz entfallen. Verdient ein Elternteil deutlich mehr, bleibt oft eine Ausgleichszahlung.
+short_answer: Betreust du dein Kind deutlich mehr als üblich, kann der Unterhalt sinken. Bei 50:50-Betreuung und ähnlichem Einkommen kann er ganz entfallen. Verdient einer deutlich mehr, bleibt oft ein Ausgleich.
+key_points: Ein übliches Kontaktrecht senkt den Unterhalt nicht | Deutlich mehr Betreuung kann den Unterhalt senken | Bei 50:50 und ähnlichem Einkommen kann er entfallen
 keywords: Unterhalt Doppelresidenz, Unterhalt Wechselmodell, Unterhalt 50 50 Betreuung, Unterhalt Betreuungsabzug, Kindesunterhalt geteilte Betreuung, Doppelresidenz Österreich
-member_teaser: Rechenschritte für den Unterhalt bei ausgedehnter Betreuung und Doppelresidenz | Checkliste, wie du Betreuungszeiten belastbar dokumentierst | Formulierungen für die Verhandlung über Betreuungsanteil und Kostenaufteilung
+member_teaser: Rechenschritte für Unterhalt bei viel Betreuung und Doppelresidenz | Checkliste: Betreuungszeiten richtig dokumentieren | Formulierungen für Betreuungsanteil und Kostenaufteilung
 member_module: modul-unterhalt
 related: doppelresidenz, kindesunterhalt-berechnen, hauptsaechlicher-aufenthalt-kind, unterhaltsvereinbarung, elternplan-erstellen
 ---
 
-Immer mehr Eltern teilen sich die Betreuung nach der Trennung stark auf – vom erweiterten Kontaktrecht bis zur echten Doppelresidenz, in Deutschland meist Wechselmodell genannt. Damit stellt sich eine naheliegende Frage: **Muss ich trotzdem den vollen Unterhalt zahlen, wenn das Kind fast die Hälfte der Zeit bei mir lebt?** Die kurze Antwort: nicht unbedingt. Die Rechtsprechung des Obersten Gerichtshofs (OGH) hat dafür Regeln entwickelt.
+**Wer sein Kind deutlich mehr betreut als üblich, zahlt unter Umständen weniger Unterhalt.** Der Oberste Gerichtshof (OGH) hat dafür Regeln entwickelt. Doppelresidenz heißt in Deutschland meist Wechselmodell.
 
-## Was ist der Ausgangspunkt beim Unterhalt?
+## Wann sinkt der Unterhalt?
 
-Grundsätzlich gilt: Der Elternteil, bei dem das Kind hauptsächlich lebt, leistet Naturalunterhalt durch Betreuung. Der andere zahlt Geldunterhalt nach der Prozentsatzmethode (siehe [Kindesunterhalt berechnen](@kindesunterhalt-berechnen)).
+Normalerweise zahlt der Elternteil Geld, bei dem das Kind nicht hauptsächlich lebt. Wie viel, erklärt [Kindesunterhalt berechnen](@kindesunterhalt-berechnen).
 
-Ein **übliches Kontaktrecht** – etwa jedes zweite Wochenende, gelegentlich ein Nachmittag unter der Woche und ein Teil der Ferien – ist dabei schon „eingepreist“. Es führt zu keiner Reduktion des Unterhalts. Auch die Kosten, die während dieser Kontakte anfallen (Essen, Ausflüge, Fahrten), trägt der zahlende Elternteil grundsätzlich selbst.
+Ein übliches Kontaktrecht ist dabei schon eingerechnet. Das ist etwa jedes zweite Wochenende und ein Teil der Ferien. Es senkt den Unterhalt nicht.
 
-## Wann wird der Unterhalt wegen Betreuung reduziert?
+Geht die Betreuung regelmäßig deutlich darüber hinaus, kann der Unterhalt sinken. Entscheidend ist die Betreuung, die wirklich stattfindet. Und ob der andere Elternteil dadurch tatsächlich Kosten spart.
 
-Wenn die Betreuung **deutlich über das übliche Maß hinausgeht**, erspart sich der hauptbetreuende Elternteil einen Teil seiner Aufwendungen. Nach der Rechtsprechung kann der Geldunterhalt dann reduziert werden. Als grobe Orientierung wird in der Praxis häufig ein Abzug in der Größenordnung von etwa 10 % des Unterhalts pro zusätzlichem regelmäßigem Betreuungstag pro Woche genannt. Ob und wie stark reduziert wird, hängt aber vom Einzelfall ab – vor allem davon, ob der Betreuungselternteil tatsächlich Kosten einspart.
+## Was gilt bei 50:50?
 
-Wichtig: Es geht um **tatsächlich gelebte**, regelmäßige Betreuung, nicht um vereinbarte Zeiten, die dann nicht stattfinden. Ferienzeiten, die über das Übliche hinausgehen, werden je nach Einzelfall ebenfalls berücksichtigt. Umgekehrt kann ein Unterhalt, der wegen ausgedehnter Betreuung reduziert wurde, wieder steigen, wenn die Betreuung später deutlich zurückgeht.
+Bei der Doppelresidenz betreut ihr beide etwa gleich viel. Ihr tragt auch die Alltagskosten etwa gleich. Dann gilt laut OGH:
 
-## Was gilt bei echter Doppelresidenz (50:50)?
+- **Ähnliches Einkommen:** Der Geldunterhalt kann ganz entfallen.
+- **Einer verdient deutlich mehr:** Meist bleibt ein Ausgleich.
+- **Gemeinsame Fixkosten:** Ihr müsst klären, wer Schule, Kleidung oder Hobbys zahlt.
 
-Bei einer Doppelresidenz betreuen beide Eltern das Kind annähernd gleich viel und tragen auch die Kosten des täglichen Lebens etwa gleichwertig. Für diesen Fall hat der OGH entschieden:
+Mehr zur Betreuungsform unter [Doppelresidenz in Österreich](@doppelresidenz).
 
-- Haben beide Eltern **ein ähnliches Einkommen**, kann der Geldunterhalt **ganz entfallen**. Jeder deckt den Bedarf in seiner Betreuungszeit selbst.
-- Verdient ein Elternteil **deutlich mehr**, bleibt in der Regel ein **Restgeldunterhalt** als Ausgleich, damit das Kind in beiden Haushalten an einem vergleichbaren Lebensstandard teilhat. Die Höhe orientiert sich am Einkommensunterschied.
-- Zusätzlich muss geklärt werden, wer **gemeinsame Fixkosten** trägt, etwa Schulgeld, Kleidung, Hobbys oder Handyvertrag – denn diese fallen nicht „pro Betreuungstag“ an.
+## Worauf kommt es an?
 
-Rechtlich muss auch bei Doppelresidenz festgelegt werden, in welchem Haushalt das Kind hauptsächlich betreut wird. Mehr dazu unter [Doppelresidenz in Österreich](@doppelresidenz) und [Hauptsächlicher Aufenthalt](@hauptsaechlicher-aufenthalt-kind).
-
-## Was passiert mit der Familienbeihilfe bei Doppelresidenz?
-
-Die Familienbeihilfe kann für ein Kind immer nur einem Elternteil ausbezahlt werden, in der Regel dem, bei dem das Kind haushaltszugehörig ist. Bei Doppelresidenz ist es deshalb sinnvoll, ausdrücklich zu vereinbaren, wie diese Leistung im Alltag verwendet oder aufgeteilt wird. Dasselbe gilt für die Aufteilung des Familienbonus Plus zwischen den Eltern, die sich nach steuerrechtlichen Regeln richtet.
-
-## Worauf kommt es in der Praxis an?
-
-Bei ausgedehnter Betreuung wird oft gestritten – nicht über die Formel, sondern über die Fakten:
-
-- **Wie viel Betreuung findet wirklich statt?** Eine nachvollziehbare Dokumentation über Monate ist viel wert.
-- **Wer zahlt was?** Gibt es eine klare Aufteilung der laufenden und der größeren Kosten?
-- **Wie weit liegen die Einkommen auseinander?** Davon hängt ab, ob ein Ausgleich fällig ist.
-- **Was steht in der Vereinbarung?** Eine Regelung ohne Kostenaufteilung führt fast immer zu Folgekonflikten.
-
-Hilfreich ist ein schriftlicher [Elternplan](@elternplan-erstellen), der Betreuungszeiten und Kosten gemeinsam regelt. Im Mitgliederbereich findest du die Rechenschritte für den Unterhalt bei ausgedehnter Betreuung sowie eine Checkliste zur Dokumentation der Betreuungszeiten.
+- wie viel Betreuung wirklich stattfindet
+- wie weit eure Einkommen auseinanderliegen
+- wer welche Kosten trägt
+- was ihr schriftlich vereinbart habt
 
 ## Häufige Fragen
 
-### Muss ich bei 50:50-Betreuung gar keinen Unterhalt zahlen?
+### Muss ich bei 50:50 gar keinen Unterhalt zahlen?
 
-Nur wenn auch die Einkommen ähnlich sind und beide Eltern die Kosten gleichwertig tragen. Verdienst du deutlich mehr, ist meist ein Ausgleichsbetrag fällig.
+Nur wenn auch eure Einkommen ähnlich sind. Verdienst du deutlich mehr, ist meist ein Ausgleich fällig.
 
-### Zählt jedes zweite Wochenende schon als ausgedehnte Betreuung?
+### Darf ich den Unterhalt selbst kürzen, wenn ich mehr betreue?
 
-Nein. Ein übliches Kontaktrecht führt zu keiner Reduktion. Erst eine Betreuung, die regelmäßig deutlich darüber hinausgeht, kann den Unterhalt mindern.
-
-### Kann ich den Unterhalt einfach selbst kürzen, wenn ich mehr betreue?
-
-Davon ist abzuraten. Ein festgesetzter Unterhalt gilt, bis er durch Vereinbarung oder Gericht geändert wird. Eigenmächtige Kürzungen können zu Rückständen und Exekution führen.
+Nein. Der Unterhalt gilt, bis er durch Vereinbarung oder Gericht geändert wird. Sonst entstehen Schulden.
 
 ### Wer bekommt bei Doppelresidenz die Familienbeihilfe?
 
-Ausbezahlt wird sie nur an einen Elternteil. Wie sie im Alltag eingesetzt wird, sollten die Eltern ausdrücklich vereinbaren.
+Sie wird nur an einen Elternteil ausbezahlt. Wie ihr sie im Alltag verwendet, solltet ihr vereinbaren.

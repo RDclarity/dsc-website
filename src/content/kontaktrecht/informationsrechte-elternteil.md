@@ -1,73 +1,56 @@
 ---
 title: Informations- und Äußerungsrechte des Elternteils ohne Obsorge
 seo_title: Informationsrecht Elternteil ohne Obsorge (§ 189)
-description: Informationsrecht des Elternteils ohne Obsorge in Österreich – was § 189 ABGB regelt, was als wichtige Angelegenheit gilt und wo Grenzen liegen.
+description: Was darfst du als Elternteil ohne Obsorge erfahren? Das Informations- und Äußerungsrecht in Österreich einfach erklärt – mit seinen Grenzen.
 slug: informationsrechte-elternteil
 hub: kontaktrecht
-short_answer: Ein Elternteil ohne Obsorge hat nach § 189 ABGB neben dem Kontaktrecht das Recht, über wichtige Angelegenheiten des Kindes rechtzeitig informiert zu werden und sich dazu in angemessener Frist zu äußern. Die Äußerung muss berücksichtigt werden, wenn sie dem Kindeswohl besser entspricht. Ein Mitentscheidungsrecht ist damit aber nicht verbunden.
+short_answer: Auch ohne Obsorge hast du das Recht, über wichtige Dinge rechtzeitig informiert zu werden. Du darfst dich dazu äußern – mitentscheiden darfst du aber nicht.
+key_points: Recht auf Information über wichtige Angelegenheiten des Kindes | Recht, dich dazu in angemessener Frist zu äußern | Kein Vetorecht – die Entscheidung trifft der andere
 keywords: Informationsrecht Elternteil, Äußerungsrecht § 189 ABGB, Rechte Vater ohne Obsorge, Rechte Mutter ohne Sorgerecht Österreich, Auskunftsrecht Elternteil Kind, Elternteil ohne Obsorge Schule
-member_teaser: Formulierungen, mit denen du Informationen über Schule, Gesundheit und wichtige Entscheidungen sachlich anfragst | Formulierungen, mit denen du als obsorgeberechtigter Elternteil informierst, ohne neue Konflikte auszulösen | Vorlage, wie du Anfragen und Antworten nachvollziehbar dokumentierst
+member_teaser: Formulierungen, um Informationen sachlich anzufragen | Formulierungen, um als obsorgeberechtigter Elternteil konfliktarm zu informieren | Vorlage, um Anfragen und Antworten festzuhalten
 member_module: modul-kontaktrecht
 related: kontaktrecht-oesterreich, gemeinsame-obsorge, alleinige-obsorge-beantragen, kommunikation-mit-ex, schule-kindergarten-trennung
 ---
 
-Wer nach einer Trennung nicht (mehr) mit der Obsorge betraut ist, fragt sich oft: Habe ich überhaupt noch ein Recht zu erfahren, was in der Schule los ist, wie es meinem Kind gesundheitlich geht oder ob es die Schule wechselt? Die Antwort ist ja – in einem bestimmten Rahmen. Das ABGB gibt dem Elternteil ohne Obsorge neben dem Kontaktrecht eigene Informations- und Äußerungsrechte.
+Hast du keine Obsorge, hast du trotzdem Rechte. Obsorge heißt: für das Kind sorgen, es erziehen und vertreten. **Ohne Obsorge darfst du über wichtige Dinge informiert werden und deine Meinung sagen** (§ 189 ABGB).
 
-## Wen betreffen die Informationsrechte nach § 189 ABGB?
+## Was umfassen diese Rechte?
 
-§ 189 ABGB richtet sich an den Elternteil, der **nicht mit der Obsorge betraut** ist. Das ist etwa der Fall, wenn ein Elternteil die [alleinige Obsorge](@alleinige-obsorge-beantragen) hat.
+- **Information:** Der andere Elternteil muss dich rechtzeitig über wichtige Angelegenheiten informieren.
+- **Äußerung:** Du darfst dich dazu in angemessener Frist äußern.
+- **Berücksichtigung:** Dein Wunsch zählt, wenn er dem Kind besser dient.
 
-Bei [gemeinsamer Obsorge](@gemeinsame-obsorge) – in Österreich nach einer Scheidung häufig der Fall – sind beide Eltern obsorgeberechtigt. Dann hast du ohnehin umfassende Rechte und Pflichten, auch wenn das Kind hauptsächlich beim anderen Elternteil lebt. Wichtige Entscheidungen sollen in diesem Fall möglichst im Einvernehmen getroffen werden.
+Mitentscheiden darfst du nicht. Ein Vetorecht hast du nicht.
 
-## Was umfassen Informations- und Äußerungsrechte?
+Hast du die [gemeinsame Obsorge](@gemeinsame-obsorge), gilt diese Regel nicht für dich. Dann hast du ohnehin weitergehende Rechte.
 
-Nach § 189 ABGB hat der Elternteil ohne Obsorge zusätzlich zum Kontaktrecht:
+## Was ist eine wichtige Angelegenheit?
 
-- das **Recht auf Information**: Er oder sie ist von der obsorgeberechtigten Person über wichtige Angelegenheiten des Kindes rechtzeitig zu verständigen, insbesondere über beabsichtigte wichtige Maßnahmen.
-- das **Recht auf Äußerung**: Er oder sie kann sich dazu in angemessener Frist äußern.
-- eine **Berücksichtigungspflicht**: Die Äußerung ist zu berücksichtigen, wenn der darin geäußerte Wunsch dem Wohl des Kindes besser entspricht.
+Typisch sind:
 
-Ein Mitentscheidungs- oder Vetorecht ist damit nicht verbunden. Die Entscheidung trifft die obsorgeberechtigte Person – sie muss die Meinung des anderen Elternteils aber ernsthaft einbeziehen.
+- Schulwahl oder Schulwechsel
+- größere medizinische Behandlungen
+- ein Umzug, vor allem wenn er Kontakte erschwert
+- eine Änderung von Name, Religion oder Staatsbürgerschaft
 
-## Was gilt als „wichtige Angelegenheit“?
+Alltagsfragen wie Essen, Schlafenszeit oder Kleidung gehören nicht dazu.
 
-Das Gesetz zählt nicht abschließend auf, was wichtig ist. Gemeint sind Entscheidungen, die für das Leben und die Entwicklung des Kindes erhebliche Bedeutung haben. Typischerweise gehören dazu etwa:
+## Wo liegen die Grenzen?
 
-- Schulwahl, Schulwechsel oder ein Wechsel der Ausbildung,
-- größere medizinische Behandlungen oder Eingriffe,
-- ein Wohnortwechsel, vor allem wenn er Kontakte erschwert,
-- eine Änderung des Namens, des Religionsbekenntnisses oder der Staatsbürgerschaft.
+Die Rechte sind kein Kontrollinstrument. Das Gericht kann sie einschränken, etwa bei ständigen, schikanösen Anfragen.
 
-Alltagsfragen – was das Kind isst, wann es schlafen geht, welche Kleidung es trägt – fallen nicht darunter.
-
-## Welche Grenzen haben diese Rechte?
-
-Die Informations- und Äußerungsrechte sind kein Kontrollinstrument. Das Gericht kann sie einschränken oder entziehen, wenn ihre Ausübung das Wohl des Kindes ernstlich gefährdet oder wenn ein Elternteil sie rechtsmissbräuchlich oder in einer für die andere Seite unzumutbaren Weise in Anspruch nimmt – etwa durch ständige, schikanöse Anfragen.
-
-Umgekehrt gilt: Kommt die obsorgeberechtigte Person ihrer Informationspflicht beharrlich nicht nach, kann sich der andere Elternteil an das Bezirksgericht wenden.
-
-## Wie bekommst du Informationen von Schule oder Ärzten?
-
-Viele Eltern ohne Obsorge möchten sich direkt bei Schule, Kindergarten oder Ärzten informieren. Ob und welche Auskünfte diese Stellen einem Elternteil ohne Obsorge direkt geben, ist nicht einheitlich geregelt und hängt auch von Datenschutzfragen ab. Der verlässlichste Weg führt daher meist über eine gute Absprache mit dem anderen Elternteil. Frag im Zweifel konkret bei der Einrichtung nach, welche Informationen sie dir geben kann. Mehr zum Umgang mit Schule und Kindergarten findest du unter [Schule und Kindergarten informieren](@schule-kindergarten-trennung).
-
-## Worauf kommt es in der Praxis an?
-
-Informationsrechte funktionieren in der Praxis nur, wenn die Kommunikation sachlich bleibt. Wer Informationen fordernd oder vorwurfsvoll einholt, erreicht oft das Gegenteil. Wer dagegen gezielt, höflich und in angemessenen Abständen nachfragt, bekommt eher Antworten – und kann im Streitfall zeigen, dass er sich korrekt verhalten hat. Hilfreich dazu ist auch [Kommunikation mit dem Ex-Partner](@kommunikation-mit-ex). Im Mitgliederbereich findest du Formulierungen für Anfragen und für Informationsnachrichten sowie eine Vorlage, mit der du den Austausch nachvollziehbar festhältst.
+Umgekehrt gilt: **Wirst du beharrlich nicht informiert, kannst du dich an das Bezirksgericht wenden.** Für einen sachlichen Ton hilft [Kommunikation mit dem Ex-Partner](@kommunikation-mit-ex).
 
 ## Häufige Fragen
 
-### Darf ich als Vater oder Mutter ohne Obsorge die Schulnoten erfahren?
+### Darf ich die Schulnoten erfahren?
 
-Schulische Entwicklung und Schulwechsel sind typische wichtige Angelegenheiten, über die du informiert werden solltest. Ob die Schule selbst Auskunft gibt, solltest du direkt dort klären.
+Die schulische Entwicklung ist typischerweise eine wichtige Angelegenheit. Ob die Schule dir direkt Auskunft gibt, klärst du am besten dort.
 
-### Kann ich eine Entscheidung des anderen Elternteils verhindern?
+### Kann ich eine Entscheidung verhindern?
 
-Nein, ein Vetorecht hast du nicht. Deine Äußerung muss aber berücksichtigt werden, wenn sie dem Kindeswohl besser entspricht.
+Nein. Deine Meinung muss aber berücksichtigt werden, wenn sie dem Kind besser dient.
 
-### Was kann ich tun, wenn ich gar nicht informiert werde?
+### Was, wenn ich gar nicht informiert werde?
 
-Frag zunächst schriftlich und sachlich nach. Wird die Informationspflicht beharrlich verletzt, kannst du dich an das Bezirksgericht wenden.
-
-### Gelten die Informationsrechte auch bei gemeinsamer Obsorge?
-
-§ 189 ABGB betrifft den Elternteil ohne Obsorge. Bei gemeinsamer Obsorge bist du selbst obsorgeberechtigt und hast damit weitergehende Rechte.
+Frag zuerst schriftlich und sachlich nach. Hilft das dauerhaft nicht, wende dich an das Bezirksgericht.

@@ -1,79 +1,54 @@
 ---
 title: Hauptsächlicher Aufenthalt – bei wem wohnt das Kind?
 seo_title: Hauptsächlicher Aufenthalt des Kindes – was gilt?
-description: Hauptsächlicher Aufenthalt des Kindes nach der Trennung – wer ihn festlegt, wie das Gericht entscheidet und welche Folgen er im Alltag hat.
+description: Hauptsächlicher Aufenthalt des Kindes nach der Trennung – wer ihn festlegt, worauf das Gericht schaut und welche Folgen er im Alltag hat.
 slug: hauptsaechlicher-aufenthalt-kind
 hub: obsorge
-short_answer: Leben obsorgeberechtigte Eltern getrennt, müssen sie festlegen, in wessen Haushalt das Kind hauptsächlich betreut wird (§ 179 ABGB). Einigen sie sich nicht, entscheidet das Bezirksgericht nach dem Kindeswohl. Der hauptsächliche Aufenthalt bestimmt unter anderem, wer den Wohnort des Kindes festlegen darf und wer Geldunterhalt leistet.
+short_answer: Leben die Eltern getrennt, müssen sie festlegen, bei wem das Kind hauptsächlich wohnt. Einigen sie sich nicht, entscheidet das Bezirksgericht nach dem Kindeswohl.
+key_points: Ihr legt fest, wo das Kind hauptsächlich lebt | Ohne Einigung entscheidet das Gericht nach dem Kindeswohl | Davon hängen Wohnort, Unterhalt und Meldeadresse ab
 keywords: hauptsächlicher Aufenthalt Kind, bei wem wohnt das Kind nach Trennung, Lebensmittelpunkt Kind, Aufenthaltsbestimmungsrecht Österreich, hauptsächliche Betreuung, Obsorge Wohnort Kind
-member_teaser: Vorlage für ein Betreuungsprotokoll, mit dem du deine Betreuung nachvollziehbar festhältst | Aufbau einer einseitigen Betreuungsübersicht für Familiengerichtshilfe und Gericht | Realitätscheck, welches Betreuungsmodell zu deinem Kind passt
+member_teaser: Vorlage für ein Betreuungsprotokoll, das deine Betreuung zeigt | Einseitige Betreuungsübersicht für Familiengerichtshilfe und Gericht | Realitätscheck – welches Betreuungsmodell passt zu deinem Kind?
 member_module: modul-obsorge
 related: gemeinsame-obsorge, doppelresidenz, obsorge-nach-scheidung, umzug-mit-kind, kindeswohl-kriterien
 ---
 
-Wenn Eltern sich trennen und beide die Obsorge behalten, muss eine Frage zwingend beantwortet werden: Bei wem lebt das Kind hauptsächlich? Das österreichische Recht spricht vom „Haushalt der hauptsächlichen Betreuung“ oder kurz vom hauptsächlichen Aufenthalt. Diese Festlegung ist mehr als eine Formalität – sie hat Folgen für den Wohnort, den Unterhalt und den Alltag des Kindes.
+Ihr trennt euch und behaltet beide die Obsorge? Dann müsst ihr klären: **Bei wem lebt das Kind hauptsächlich?** Das Gesetz nennt das den „Haushalt der hauptsächlichen Betreuung“.
 
-## Was bedeutet hauptsächlicher Aufenthalt?
+## Was bedeutet das?
 
-Der hauptsächliche Aufenthalt bezeichnet den Haushalt, in dem das Kind überwiegend lebt und betreut wird – umgangssprachlich seinen Lebensmittelpunkt. Er ist von der Obsorge zu unterscheiden: Beide Eltern können die Obsorge gemeinsam haben, während das Kind hauptsächlich bei einem von ihnen wohnt. Der Elternteil, in dessen Haushalt das Kind hauptsächlich betreut wird, muss dabei mit der gesamten Obsorge betraut sein.
+Gemeint ist der Haushalt, in dem das Kind überwiegend lebt. Also sein Lebensmittelpunkt. Der andere Elternteil verliert dadurch weder die Obsorge noch seine Rolle. Seine Zeit mit dem Kind regelt das Kontaktrecht.
 
-Der andere Elternteil verliert durch diese Festlegung weder seine Obsorge noch seine Bedeutung für das Kind. Seine Zeit mit dem Kind wird über das [Kontaktrecht](@kontaktrecht-oesterreich) geregelt – und die kann je nach Vereinbarung sehr umfangreich sein.
+Zuerst entscheidet ihr Eltern selbst. Gelingt keine Einigung, entscheidet das Bezirksgericht.
 
-## Wer legt den hauptsächlichen Aufenthalt fest?
+## Welche Folgen hat das?
 
-In erster Linie die Eltern selbst. Bei einer einvernehmlichen Scheidung gehört diese Festlegung zur verpflichtenden Vereinbarung. Auch ohne Scheidung, etwa bei getrennt lebenden unverheirateten Eltern mit gemeinsamer Obsorge, müssen die Eltern den hauptsächlichen Aufenthalt bestimmen.
+- **Wohnort:** Der betreuende Elternteil bestimmt ihn grundsätzlich. Für einen Umzug ins Ausland gelten strengere Regeln (siehe [Umzug mit Kind](@umzug-mit-kind)).
+- **Unterhalt:** Wer betreut, leistet seinen Unterhalt durch die Betreuung. Der andere zahlt meist Geld.
+- **Meldeadresse und Schule:** Der Hauptwohnsitz liegt meist in diesem Haushalt.
+- **Familienbeihilfe:** Sie richtet sich grundsätzlich danach, in welchem Haushalt das Kind lebt.
 
-Gelingt keine Einigung, entscheidet das Bezirksgericht. Häufig ordnet es vorher eine Phase der vorläufigen elterlichen Verantwortung an, in der ein Elternteil die hauptsächliche Betreuung übernimmt und der andere ausreichend Kontakt erhält, um ebenfalls Pflege und Erziehung wahrzunehmen.
+## Worauf schaut das Gericht?
 
-## Welche Folgen hat der hauptsächliche Aufenthalt?
+Maßstab ist das Kindeswohl. Wichtig sind vor allem:
 
-Die Festlegung wirkt sich auf mehrere Bereiche aus:
+- wer das Kind bisher überwiegend betreut hat
+- Bindungen, auch zu Geschwistern
+- wer im Alltag wirklich für das Kind da sein kann
+- wer den Kontakt zum anderen Elternteil unterstützt
+- der Wille des Kindes, je nach Alter
 
-- **Wohnort:** Der hauptsächlich betreuende Elternteil darf den Wohnort des Kindes grundsätzlich bestimmen. Für eine Verlegung ins Ausland braucht er bei gemeinsamer Obsorge aber die Zustimmung des anderen Elternteils oder des Gerichts (mehr unter [Mit dem Kind umziehen](@umzug-mit-kind)).
-- **Unterhalt:** Der hauptsächlich betreuende Elternteil leistet seinen Beitrag in der Regel durch Betreuung (Naturalunterhalt), der andere durch Geldunterhalt. Wie dieser berechnet wird, erklärt der Beitrag zum [Kindesunterhalt](@kindesunterhalt-berechnen).
-- **Meldeadresse und Schule:** Der Hauptwohnsitz des Kindes liegt in der Regel im Haushalt der hauptsächlichen Betreuung, was auch für Schule und Kindergarten eine Rolle spielt.
-- **Familienleistungen:** Familienbeihilfe und damit verbundene Leistungen richten sich grundsätzlich nach der Haushaltszugehörigkeit des Kindes.
-
-## Nach welchen Kriterien entscheidet das Gericht?
-
-Maßstab ist das Kindeswohl nach § 138 ABGB. In der Praxis schauen Gerichte und Familiengerichtshilfe besonders auf:
-
-- **Kontinuität:** Wer hat das Kind bisher überwiegend betreut? Wo sind Schule, Freunde, Vereine?
-- **Bindungen:** Zu wem hat das Kind welche Beziehung, gibt es Geschwister?
-- **Betreuungsmöglichkeiten:** Wer kann das Kind im Alltag tatsächlich versorgen – auch mit Blick auf Arbeitszeiten?
-- **Bindungstoleranz:** Welcher Elternteil unterstützt den Kontakt zum anderen?
-- **Wille des Kindes:** Je älter das Kind, desto mehr Gewicht hat seine Meinung.
-
-Kein Kriterium entscheidet allein. Das Gericht wägt die Umstände im Einzelfall ab.
-
-## Und was ist mit der Doppelresidenz?
-
-Viele Eltern möchten, dass ihr Kind etwa gleich viel Zeit in beiden Haushalten verbringt. Auch das ist in Österreich möglich – selbst dann muss formal ein hauptsächlicher Aufenthalt festgelegt werden. Mehr dazu im Beitrag zur [Doppelresidenz](@doppelresidenz).
-
-## Worauf es in der Praxis ankommt
-
-Wenn der hauptsächliche Aufenthalt strittig ist, kommt es weniger auf Behauptungen an als darauf, was du konkret zeigen kannst. Entscheidend ist in der Praxis:
-
-- dass du deine bisherige und künftige Betreuung nachvollziehbar beschreiben kannst
-- dass du die wichtigsten Informationen zu deinem Kind kompakt parat hast
-- dass dein Vorschlag zu Alter, Alltag und Bindungen deines Kindes passt
-
-Wie du deine Betreuung festhältst und für Familiengerichtshilfe und Gericht übersichtlich aufbereitest, zeigen wir im Mitgliederbereich.
+**Kein Punkt entscheidet allein.** Auch bei der [Doppelresidenz](@doppelresidenz) legt ihr formal einen Haushalt fest.
 
 ## Häufige Fragen
 
-### Verliere ich die Obsorge, wenn das Kind hauptsächlich beim anderen Elternteil lebt?
+### Verliere ich die Obsorge, wenn das Kind beim anderen lebt?
 
-Nein. Die gemeinsame Obsorge kann trotzdem bestehen bleiben. Der hauptsächliche Aufenthalt regelt, wo das Kind überwiegend lebt, nicht wer rechtlich verantwortlich ist.
+Nein. Die gemeinsame Obsorge kann bestehen bleiben. Geregelt wird nur, wo das Kind überwiegend lebt.
 
-### Kann der hauptsächliche Aufenthalt später geändert werden?
+### Kann man das später ändern?
 
-Ja, wenn sich die Verhältnisse maßgeblich ändern und eine Änderung dem Kindeswohl dient. Die Eltern können sich einigen, sonst entscheidet das Gericht auf Antrag.
+Ja, wenn sich die Lage deutlich ändert und es dem Kind dient. Ohne Einigung entscheidet das Gericht auf Antrag.
 
-### Darf der hauptsächlich betreuende Elternteil einfach in eine andere Stadt ziehen?
+### Ab wann darf das Kind selbst wählen?
 
-Innerhalb Österreichs darf er den Wohnort grundsätzlich bestimmen, sollte den anderen Elternteil aber rechtzeitig informieren. Erschwert der Umzug den Kontakt stark, kann das zu einem neuen Verfahren führen.
-
-### Ab welchem Alter kann das Kind selbst entscheiden, wo es wohnt?
-
-Eine fixe Altersgrenze gibt es nicht. Der Wille des Kindes wird mit zunehmendem Alter immer stärker berücksichtigt; ab 14 Jahren hat er in der Praxis großes Gewicht.
+Eine fixe Altersgrenze gibt es nicht. Seine Meinung zählt mit dem Alter immer mehr, ab 14 Jahren sehr stark.

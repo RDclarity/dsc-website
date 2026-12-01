@@ -1,80 +1,53 @@
 ---
 title: Loyalitätskonflikt – wenn das Kind zwischen den Eltern steht
 seo_title: Loyalitätskonflikt beim Kind nach der Trennung
-description: Was ist ein Loyalitätskonflikt bei Kindern getrennter Eltern? Woran du ihn erkennst, wie er entsteht und was Eltern tun können, um ihr Kind zu entlasten.
+description: Was ist ein Loyalitätskonflikt bei Kindern getrennter Eltern? Woran du ihn erkennst, wie er entsteht und was dein Kind entlastet.
 slug: loyalitaetskonflikt-kind
 hub: kinder
-short_answer: Ein Loyalitätskonflikt entsteht, wenn ein Kind das Gefühl hat, einen Elternteil zu verraten, sobald es den anderen liebt oder sich bei ihm wohlfühlt. Auslöser sind oft Streit, Abwertungen oder unausgesprochene Erwartungen der Eltern. Das österreichische Recht nennt die Vermeidung von Loyalitätskonflikten ausdrücklich als Kriterium des Kindeswohls.
+short_answer: Ein Loyalitätskonflikt heißt: Dein Kind fühlt sich zwischen den Eltern hin- und hergerissen. Es glaubt, einen Elternteil zu verraten, wenn es den anderen lieb hat oder sich dort wohlfühlt.
+key_points: Das Kind fühlt sich schuldig, wenn es den anderen Elternteil mag | Er entsteht oft durch Abwertung, Ausfragen und Streit | Erlaube deinem Kind ausdrücklich, beide Eltern zu lieben
 keywords: Loyalitätskonflikt Kind, Loyalitätskonflikt Trennung, Kind zwischen den Eltern, Scheidungskind Loyalität, Kind hin und hergerissen, Loyalitätskonflikt Anzeichen
-member_teaser: Selbstcheck, mit dem du erkennst, wo du dein Kind unbewusst unter Druck setzt | Entlastungssätze, die du deinem Kind wörtlich sagen kannst | Reparatursätze für den Fall, dass dir vor dem Kind doch etwas herausrutscht
+member_teaser: Selbstcheck: Wo setzt du dein Kind unbewusst unter Druck? | Entlastungssätze zum wörtlichen Übernehmen | Reparatursätze, wenn dir doch etwas herausrutscht
 member_module: modul-kinder
 related: kind-als-bote, kinder-beduerfnisse-scheidung, eltern-kind-entfremdung, kindeswohl-kriterien, kind-will-nicht-zum-anderen-elternteil
 ---
 
-Ein Loyalitätskonflikt bedeutet, dass sich ein Kind innerlich zwischen seinen Eltern hin- und hergerissen fühlt. Es liebt beide, hat aber das Gefühl, dass Nähe zu einem Elternteil den anderen kränkt oder verletzt. Für Kinder getrennter Eltern gehört das zu den belastendsten Erfahrungen – und gleichzeitig zu denen, auf die Eltern den größten Einfluss haben.
-
-## Was ist ein Loyalitätskonflikt bei Kindern?
-
-Kinder sind ihren Eltern gegenüber von Natur aus loyal. Solange die Eltern ein Paar sind, ist das unproblematisch. Nach einer Trennung, besonders bei anhaltendem Streit, gerät diese doppelte Loyalität unter Druck. Das Kind spürt – oft ohne dass es ausgesprochen wird –, dass ein Elternteil sich ärgert, traurig wird oder still wird, wenn es vom anderen erzählt.
-
-Kinder lösen diese Spannung auf unterschiedliche Weise. Manche passen sich dem Elternteil an, bei dem sie gerade sind. Manche verschweigen, was beim anderen schön war. Andere ergreifen klar Partei, weil das die innere Zerrissenheit beendet. Keine dieser Strategien ist auf Dauer gut für das Kind.
+Dein Kind liebt beide Eltern. Nach einer Trennung spürt es aber oft: Nähe zum einen kränkt den anderen. Das belastet Kinder sehr. Gleichzeitig hast du hier viel Einfluss.
 
 ## Woran erkennst du einen Loyalitätskonflikt?
 
-Mögliche Anzeichen sind:
+Mögliche Anzeichen:
 
-- Dein Kind erzählt kaum oder gar nichts von der Zeit beim anderen Elternteil.
-- Es wirkt vor oder nach Übergaben besonders angespannt, traurig oder gereizt.
-- Es sagt jedem Elternteil, was dieser vermutlich hören möchte.
-- Es fragt, ob es den anderen Elternteil lieb haben „darf“.
-- Es hat Schuldgefühle, wenn es Spaß beim anderen Elternteil hatte.
-- Es lehnt einen Elternteil plötzlich ab, ohne nachvollziehbaren Anlass.
+- Dein Kind erzählt kaum von der Zeit beim anderen Elternteil.
+- Es ist vor oder nach Übergaben sehr angespannt.
+- Es sagt jedem Elternteil, was er hören will.
+- Es fragt, ob es den anderen lieb haben „darf“.
+- Es lehnt einen Elternteil plötzlich ohne erkennbaren Grund ab.
 
-Einzelne dieser Punkte können auch andere Ursachen haben. Wenn mehrere zusammenkommen und über längere Zeit bestehen, lohnt ein genauer Blick. Schwierig wird es, wenn ein Kind den Kontakt zu einem Elternteil verweigert. Dann hilft die Seite [Was tun, wenn das Kind nicht zum anderen Elternteil will?](@kind-will-nicht-zum-anderen-elternteil) weiter.
+Einzelne Punkte können auch andere Ursachen haben. **Kommen mehrere zusammen und halten sie an, schau genauer hin.**
 
-## Wie entstehen Loyalitätskonflikte?
+## Wie entsteht ein Loyalitätskonflikt?
 
-Meist nicht durch große Taten, sondern durch viele kleine Momente:
+**Meist durch viele kleine Momente.** Zum Beispiel durch abwertende Bemerkungen, Augenrollen, Ausfragen oder Streit bei Übergaben. Oder das Kind soll Nachrichten überbringen. Mehr dazu: [Warum Kinder keine Boten sein dürfen](@kind-als-bote).
 
-- abwertende Bemerkungen über den anderen Elternteil, auch in Telefonaten, die das Kind mithört
-- Seufzen, Augenrollen oder Schweigen, wenn das Kind vom anderen Elternteil erzählt
-- Ausfragen nach der Rückkehr
-- das Kind als Überbringer von Nachrichten einsetzen – mehr dazu unter [Warum Kinder keine Boten sein dürfen](@kind-als-bote)
-- sichtbare Traurigkeit, wenn das Kind zum anderen Elternteil geht
-- Streit bei Übergaben oder Gespräche über Gericht und Unterhalt in Hörweite
+Das Gesetz zählt den Schutz vor Loyalitätskonflikten ausdrücklich zum Kindeswohl (§ 138 ABGB). Eltern müssen außerdem alles unterlassen, was die Beziehung des Kindes zum anderen Elternteil stört. Das nennt man Wohlverhaltensgebot.
 
-Viele Eltern tun das nicht absichtlich. Gerade deshalb ist ein ehrlicher Blick auf das eigene Verhalten so wertvoll.
+## Was hilft deinem Kind?
 
-## Was sagt das österreichische Recht dazu?
+**Sag deinem Kind ausdrücklich, dass es beide Eltern lieben darf.** Sprich neutral über den anderen Elternteil. Rutscht dir doch etwas heraus, rück es danach gerade.
 
-Das Kindeswohl ist der Maßstab für alle Entscheidungen, die ein Kind betreffen. § 138 ABGB zählt die Kriterien dafür auf. Ausdrücklich genannt werden dort unter anderem verlässliche Kontakte zu beiden Elternteilen und die Vermeidung von Loyalitätskonflikten und Schuldgefühlen des Kindes. Mehr dazu unter [Was bedeutet Kindeswohl nach § 138 ABGB?](@kindeswohl-kriterien).
-
-Daneben gilt das sogenannte Wohlverhaltensgebot: Eltern haben alles zu unterlassen, was das Verhältnis des Kindes zum anderen Elternteil beeinträchtigt oder dessen Aufgaben erschwert. Wie Eltern damit umgehen, kann in einem Obsorge- oder Kontaktrechtsverfahren eine Rolle spielen.
-
-## Wie kannst du dein Kind entlasten?
-
-Kinder brauchen die ausdrückliche Erlaubnis, beide Eltern zu lieben – nicht nur gedacht, sondern ausgesprochen und vorgelebt. Hilfreich ist, über den anderen Elternteil neutral oder freundlich zu sprechen, wenn das Kind dabei ist, und Erzählungen über die Zeit beim anderen Elternteil gelassen anzunehmen. Konflikte gehören zwischen die Erwachsenen, nicht vor das Kind.
-
-Wichtig ist auch der Umgang mit Fehlern. Kein Elternteil schafft es immer, ruhig zu bleiben. Entscheidend ist, eine abwertende Bemerkung oder einen Streit vor dem Kind danach wieder geradezurücken. Das entlastet das Kind und zeigt ihm, dass es nicht verantwortlich ist.
-
-In der Praxis kommt es darauf an, die eigenen unbewussten Muster zu erkennen, passende Worte für die Entlastung zu haben und Fehler gegenüber dem Kind zu reparieren. Im Mitgliederbereich findest du dafür einen Selbstcheck, Entlastungs- und Reparatursätze zum wörtlichen Übernehmen sowie Wenn-dann-Szenarien.
-
-Hält ein Loyalitätskonflikt lange an oder lehnt dein Kind einen Elternteil völlig ab, kann eine Familienberatungsstelle oder die Kinder- und Jugendhilfe unterstützen. Lies dazu auch [Eltern-Kind-Entfremdung erkennen und vermeiden](@eltern-kind-entfremdung).
+Lehnt dein Kind einen Elternteil lange völlig ab? Dann können eine Familienberatungsstelle oder die Kinder- und Jugendhilfe helfen. Lies auch [Eltern-Kind-Entfremdung erkennen und vermeiden](@eltern-kind-entfremdung).
 
 ## Häufige Fragen
 
-### Kann ich einen Loyalitätskonflikt verhindern, wenn der andere Elternteil nicht mitmacht?
+### Was, wenn der andere Elternteil nicht mitmacht?
 
-Ganz verhindern vielleicht nicht, aber deutlich abmildern. Ein Elternteil, der sein Kind konsequent entlastet und den anderen Elternteil nicht abwertet, gibt dem Kind einen sicheren Ort ohne Druck.
+Ganz verhindern kannst du den Konflikt dann vielleicht nicht. Aber wenn du dein Kind konsequent entlastest, hat es bei dir einen sicheren Ort.
 
-### Ist es ein Loyalitätskonflikt, wenn mein Kind nur bei mir sein will?
+### Darf ich fragen, wie es beim anderen Elternteil war?
 
-Das kann sein, muss aber nicht. Es kann auch andere Gründe geben, etwa Probleme beim anderen Elternteil. Frag nach dem konkreten Anlass und nimm die Gefühle ernst, ohne dich zu freuen oder den anderen Elternteil zu verurteilen.
+Ja, eine offene Frage ist in Ordnung. Problematisch wird es, wenn du ausfragst oder Informationen sammelst.
 
-### Darf ich mein Kind fragen, wie es beim anderen Elternteil war?
+### Ab welchem Alter gibt es Loyalitätskonflikte?
 
-Ja, eine offene, interessierte Frage ist in Ordnung. Problematisch wird es, wenn daraus ein Ausfragen wird oder du Informationen über den anderen Elternteil sammelst.
-
-### Ab welchem Alter treten Loyalitätskonflikte auf?
-
-Grundsätzlich in jedem Alter. Besonders deutlich zeigen sie sich oft bei Volksschulkindern, die die Gefühle der Eltern schon gut wahrnehmen, aber noch wenig Abstand dazu haben.
+In jedem Alter. Besonders deutlich zeigen sie sich oft bei Volksschulkindern.

@@ -1,70 +1,54 @@
 ---
 title: Auto, Hausrat und Haustiere: Wer bekommt was bei der Scheidung?
 seo_title: Auto, Hausrat und Haustiere bei der Scheidung
-description: Auto, Hausrat und Haustiere bei der Scheidung in Österreich: was zum Gebrauchsvermögen zählt, was persönlich bleibt und wer Auto und Hund bekommt.
+description: Auto, Hausrat und Haustiere bei der Scheidung in Österreich: was geteilt wird, was bei dir bleibt und wer Auto und Hund bekommt. Einfach erklärt.
 slug: auto-hausrat-haustiere
 hub: vermoegen
-short_answer: Ein gemeinsam genutztes Auto und der Hausrat gehören in Österreich zum ehelichen Gebrauchsvermögen und werden bei der Scheidung nach Billigkeit aufgeteilt, meist nach dem Zeitwert. Persönliche Gegenstände, Berufsausstattung sowie Eingebrachtes, Geerbtes und Geschenktes bleiben grundsätzlich außen vor. Haustiere sind rechtlich keine Sachen, werden bei der Aufteilung aber ähnlich wie Hausrat behandelt.
+short_answer: Hausrat und ein gemeinsam genutztes Auto werden bei der Scheidung aufgeteilt, meist nach dem heutigen Wert. Haustiere werden ähnlich wie Hausrat einem von euch zugeteilt.
 keywords: Hausrat Scheidung, Auto Scheidung, Haustier Scheidung, Hund Scheidung wer bekommt ihn, Möbel Scheidung aufteilen, Leasing Auto Trennung, Gebrauchsvermögen Hausrat
-member_teaser: Vorlage für die Vermögensaufstellung mit Hausrat, Fahrzeugen und Tieren | Unterlagen-Checkliste mit Kaufbelegen, Typenschein und Leasingvertrag | Verhandlungsstrategie, um Kleinkrieg um Einzelstücke zu vermeiden
+key_points: Hausrat und Familienauto gehören zur Aufteilung | Es zählt der heutige Wert, nicht der Neupreis | Persönliches, Berufliches und Geerbtes bleibt meist bei dir
+member_teaser: Vorlage für die Aufstellung mit Hausrat, Fahrzeugen und Tieren | Unterlagen-Checkliste mit Kaufbelegen, Typenschein und Leasingvertrag | Strategie gegen den Kleinkrieg um Einzelstücke
 member_module: modul-vermoegen
 related: vermoegensaufteilung-scheidung, ehewohnung-scheidung, schulden-scheidung, kind-zwei-zuhause
 ---
 
-Wer bekommt das Auto, die Couch, die Waschmaschine und den Hund? Solche Fragen wirken im Vergleich zu Haus und Ersparnissen klein, sind aber bei vielen Scheidungen in Österreich besonders emotional. Rechtlich gelten auch hier die Regeln der nachehelichen Aufteilung nach den §§ 81 ff EheG: Was beide während der Lebensgemeinschaft genutzt haben, wird nach Billigkeit verteilt. Persönliches und Ausgenommenes bleibt beim jeweiligen Ehegatten.
+Wer bekommt das Auto, die Couch und den Hund? Solche Fragen sind oft besonders emotional. **Was ihr beide in der Ehe genutzt habt, wird fair aufgeteilt.** Persönliches bleibt bei der jeweiligen Person.
 
-## Gehört der Hausrat zur Aufteilung?
+## Was gilt für den Hausrat?
 
-Ja. Das Gesetz zählt den **Hausrat** ausdrücklich zum ehelichen Gebrauchsvermögen. Gemeint sind alle beweglichen Sachen, die dem gemeinsamen Haushalt gedient haben, etwa Möbel, Küchengeräte, Waschmaschine, Fernseher, Geschirr, Bettwäsche oder Gartengeräte. Wer die Sachen bezahlt hat oder auf wessen Namen die Rechnung lautet, ist dafür nicht entscheidend.
+Hausrat sind alle Dinge für den gemeinsamen Haushalt. Zum Beispiel Möbel, Küchengeräte, Waschmaschine oder Fernseher. Wer sie bezahlt hat, ist nicht entscheidend.
 
-Nicht aufgeteilt werden in der Regel:
+Nicht geteilt werden meist:
 
-- Sachen, die **nur einem Ehegatten zum persönlichen Gebrauch** dienen, etwa Kleidung, persönliche Erinnerungsstücke oder Hobbyausrüstung, die nur einer nutzt,
-- Gegenstände, die der **Ausübung des Berufs** dienen, etwa ein Arbeitslaptop oder Werkzeug für die eigene Tätigkeit,
-- Hausrat, den ein Ehegatte **eingebracht, geerbt oder von Dritten geschenkt** bekommen hat.
+- Dinge für deinen persönlichen Gebrauch, etwa Kleidung,
+- Dinge für deinen Beruf, etwa Werkzeug,
+- Dinge, die jemand mitgebracht, geerbt oder geschenkt bekommen hat,
+- Sachen, die den Kindern gehören.
 
-Für eingebrachten, geerbten oder geschenkten Hausrat gibt es eine Ausnahme: Er kann trotzdem einbezogen werden, wenn der andere Ehegatte zur Sicherung seiner Lebensbedürfnisse auf die Weiterbenützung angewiesen ist. Schmuck oder Kunst, die als Wertanlage gekauft wurden, können außerdem zu den ehelichen Ersparnissen zählen.
-
-## Wie wird der Hausrat verteilt?
-
-Hausrat wird in der Praxis selten Stück für Stück bewertet. Üblich ist, dass jeder die Dinge bekommt, die er oder sie braucht oder besonders schätzt, und am Ende grob ausgeglichen wird. Maßgeblich ist dabei der **Zeitwert**, also das, was die Sachen heute noch wert sind, nicht der Neupreis. Gebrauchte Möbel und Geräte sind oft deutlich weniger wert, als man denkt.
-
-Bei der Verteilung spielen auch die Kinder eine Rolle. Der Elternteil, bei dem die Kinder hauptsächlich leben, braucht oft mehr Haushaltsausstattung. Gleichzeitig sollen Kinder auch beim anderen Elternteil ein Zuhause haben, siehe [Zwei Zuhause: Struktur und Rituale für Kinder](@kind-zwei-zuhause). Sachen, die den Kindern selbst gehören, etwa Spielzeug, Kinderzimmermöbel oder Geschenke an die Kinder, werden nicht zwischen den Eltern aufgeteilt.
+Meist bekommt jeder, was er braucht, und am Ende wird grob ausgeglichen. **Es zählt der heutige Wert, nicht der Neupreis.** Gebrauchte Möbel sind oft weniger wert, als man denkt.
 
 ## Wer bekommt das Auto?
 
-Ein Auto, das während der Ehe angeschafft und von der Familie genutzt wurde, ist Gebrauchsvermögen und wird aufgeteilt, auch wenn es nur auf einen Ehegatten zugelassen ist. Hat nur einer das Auto genutzt, etwa für den Arbeitsweg, und der andere ein eigenes Fahrzeug, kann es als Sache des persönlichen Gebrauchs oder des Berufs ausgenommen sein.
+Ein Familienauto aus der Ehezeit wird aufgeteilt. Das gilt auch, wenn es nur auf eine Person zugelassen ist. Ein Firmenauto gehört nicht zum Familienvermögen.
 
-Häufige Sonderfälle:
-
-- **Leasing oder Kredit**: Das Auto gehört bei Leasing in der Regel der Leasinggesellschaft. Geregelt werden muss dann, wer den Vertrag übernimmt und weiterzahlt. Wer mitunterschrieben hat, haftet gegenüber dem Leasinggeber weiter, siehe [Wer zahlt die Schulden nach der Scheidung?](@schulden-scheidung).
-- **Firmenauto**: Ein Dienst- oder Firmenwagen gehört nicht zum ehelichen Vermögen.
-- **Zwei Autos**: Oft bekommt jeder eines, und der Wertunterschied wird ausgeglichen.
+Bei Leasing oder Kredit müsst ihr regeln, wer den Vertrag übernimmt. Wer unterschrieben hat, haftet weiter. Mehr dazu unter [Wer zahlt die Schulden nach der Scheidung?](@schulden-scheidung).
 
 ## Wer bekommt das Haustier?
 
-Tiere sind nach österreichischem Recht **keine Sachen**. Soweit keine besonderen Regeln bestehen, werden die Vorschriften über Sachen aber auf sie angewendet. Bei der Scheidung werden Haustiere daher ähnlich wie Hausrat behandelt und einem Ehegatten zugewiesen. Ein Tier, das ein Ehegatte schon vor der Ehe hatte, bleibt grundsätzlich bei ihm.
+Tiere sind rechtlich keine Sachen. Bei der Aufteilung werden sie aber ähnlich wie Hausrat behandelt. Das Tier wird einer Person zugeteilt.
 
-Ein gesetzliches „Besuchsrecht“ für Haustiere gibt es nicht. Bei der Entscheidung kann aber eine Rolle spielen, wer sich bisher überwiegend um das Tier gekümmert hat und wo es besser versorgt ist. Auch die Bindung der Kinder an das Tier ist ein Argument, das in Verhandlungen oft den Ausschlag gibt. Paare können frei vereinbaren, dass der Hund zum Beispiel mit den Kindern wechselt oder dass Tierarzt- und Futterkosten geteilt werden.
-
-## Darf ich Sachen schon vor der Aufteilung mitnehmen?
-
-Wer auszieht, nimmt meist zunächst das Nötigste mit. Das ist normal. Problematisch wird es, wenn größere Werte heimlich entfernt werden oder Gegenstände des anderen verschwinden. Das verschärft den Konflikt und ändert an der Aufteilung meist nichts, weil die Werte trotzdem eingerechnet werden. Mehr dazu unter [Ausziehen vor der Scheidung](@ausziehen-vor-scheidung).
-
-## Worauf es in der Praxis ankommt
-
-Beim Hausrat eskalieren Konflikte oft an Kleinigkeiten, weil an Gegenständen Erinnerungen hängen. Der Streit um ein einzelnes Möbelstück kann mehr Anwaltskosten verursachen, als es wert ist. Hilfreich sind eine vollständige Liste, realistische Zeitwerte und eine klare Vorstellung davon, was dir wirklich wichtig ist. Im Mitgliedermodul findest du dazu eine Vorlage für die Vermögensaufstellung, eine Unterlagen-Checkliste und eine Verhandlungsstrategie, die Kleinkrieg um Einzelstücke vermeidet.
+Ein gesetzliches Besuchsrecht für Tiere gibt es nicht. Wichtig ist oft, wer sich bisher gekümmert hat. Auch die Bindung der Kinder an das Tier spielt eine Rolle. Ideen für die Kinder findest du unter [Zwei Zuhause](@kind-zwei-zuhause).
 
 ## Häufige Fragen
 
 ### Wird der Hausrat bei der Scheidung halbiert?
 
-Nicht Stück für Stück. Meist wird der Hausrat nach Bedarf verteilt und wertmäßig grob ausgeglichen. Maßgeblich ist der Zeitwert, nicht der Neupreis.
+Nicht Stück für Stück. Meist wird nach Bedarf verteilt und grob nach dem heutigen Wert ausgeglichen.
 
-### Wer bekommt den Hund bei der Scheidung?
+### Wer bekommt den Hund?
 
-Das Tier wird einem Ehegatten zugewiesen, ähnlich wie Hausrat. Wer sich bisher gekümmert hat und die Bindung der Kinder an das Tier spielen dabei oft eine Rolle.
+Der Hund wird einer Person zugeteilt, ähnlich wie Hausrat. Wer sich gekümmert hat und die Kinder spielen dabei oft eine Rolle.
 
-### Was passiert mit dem Leasingauto?
+### Darf ich Sachen schon vorher mitnehmen?
 
-Ihr müsst regeln, wer den Leasingvertrag übernimmt. Gegenüber der Leasinggesellschaft bleibt verpflichtet, wer unterschrieben hat, bis sie einer Änderung zustimmt.
+Das Nötigste mitzunehmen ist normal. Größere Werte heimlich wegzuschaffen bringt meist nichts, weil sie trotzdem eingerechnet werden.

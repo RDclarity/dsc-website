@@ -1,66 +1,55 @@
 ---
 title: Finanzen vor der Trennung ordnen: Worauf kommt es an?
 seo_title: Finanzen vor der Trennung ordnen
-description: Finanzen vor der Trennung ordnen: Warum ein Überblick über Konten, Kredite und Verträge so wichtig ist, was rechtlich gilt und welche Fehler teuer werden.
+description: Finanzen vor der Trennung ordnen: Warum ein Überblick über Konten, Kredite und Verträge so wichtig ist und welche Fehler teuer werden.
 slug: finanzen-vor-trennung-ordnen
 hub: vermoegen
-short_answer: Wer die Finanzen vor der Trennung ordnet, verhandelt später auf Augenhöhe. Wichtig sind ein vollständiger Überblick über Vermögen, Konten, Kredite und laufende Verträge, Belege zum Zeitpunkt der Trennung und ein eigenes Konto. Für die Aufteilung zählt in Österreich grundsätzlich das Vermögen bei Aufhebung der Lebensgemeinschaft, eigenmächtiges Beiseiteschaffen bringt meist keinen Vorteil.
+short_answer: Wer die Finanzen vor der Trennung ordnet, verhandelt später auf Augenhöhe. Wichtig sind ein Überblick über Vermögen und Schulden, Belege zum Trennungszeitpunkt und ein eigenes Konto.
 keywords: Finanzen Trennung, Finanzen vor Scheidung ordnen, Vermögensübersicht Scheidung, eigenes Konto Trennung, Trennung Geld vorbereiten, Unterlagen Scheidung Vermögen
-member_teaser: Vorlage für deine vollständige Vermögensaufstellung | Unterlagen-Checkliste: was du sammeln solltest und woher du es bekommst | Die teuersten Fehler mit Konten, Krediten und Bürgschaften samt Gegenstrategie
+key_points: Verschaff dir einen Überblick über Vermögen, Schulden und Verträge | Sichere die Kontostände rund um den Trennungszeitpunkt | Eröffne ein eigenes Konto, aber räum keine Konten leer
+member_teaser: Vorlage für deine vollständige Vermögensaufstellung | Unterlagen-Checkliste: was du brauchst und woher | Die teuersten Fehler mit Konten und Krediten
 member_module: modul-vermoegen
 related: scheidung-vorbereiten-checkliste, fehler-vor-scheidung, ersparnisse-konten-scheidung, schulden-scheidung, unterhalt-waehrend-trennung
 ---
 
-Wer sich trennt, steht oft vor einem finanziellen Durcheinander: gemeinsame Konten, laufende Kredite, Versicherungen, Daueraufträge und ein Partner, der vielleicht mehr über das Geld weiß als man selbst. Die Finanzen vor oder während der Trennung zu ordnen, ist einer der wirksamsten Schritte, um später fair verhandeln zu können. Es geht dabei nicht darum, dem anderen etwas wegzunehmen, sondern darum, zu wissen, was da ist, und die eigene Handlungsfähigkeit zu sichern.
+Gemeinsame Konten, laufende Kredite, viele Verträge: Bei einer Trennung ist das oft ein Durcheinander. **Wer früh Ordnung schafft, kann später fair verhandeln.** Es geht nicht darum, dem anderen etwas wegzunehmen. Es geht darum, zu wissen, was da ist.
 
-## Warum ist der finanzielle Überblick so wichtig?
+## Warum ist der Überblick so wichtig?
 
-Bei der Scheidung werden in Österreich das eheliche Gebrauchsvermögen und die ehelichen Ersparnisse aufgeteilt. Für die Frage, was vorhanden ist, kommt es nach der Rechtsprechung grundsätzlich auf den Zeitpunkt der **Aufhebung der ehelichen Lebensgemeinschaft** an. Wer zu diesem Zeitpunkt keinen Überblick hat, kann später nur schwer belegen, welche Konten, Depots oder Sparbücher es gab und wie hoch die Stände waren.
+Bei der Aufteilung zählt grundsätzlich das Vermögen beim Ende der Lebensgemeinschaft. Meist ist das die Trennung. Wer dann keinen Überblick hat, kann später schwer belegen, was es gab.
 
-In vielen Partnerschaften kümmert sich eine Person überwiegend um die Finanzen. Die andere Person weiß dann oft nicht, welche Verträge bestehen. Das ist kein Vorwurf, aber bei einer Trennung ein echtes Risiko. Je früher du dir ein Bild machst, desto besser.
+Oft kümmert sich nur eine Person um das Geld. Das ist kein Vorwurf. Bei einer Trennung ist es aber ein echtes Risiko.
 
 ## Was gehört in den Überblick?
 
-Ein vollständiger finanzieller Überblick umfasst mehr als die Kontostände. Grob lassen sich diese Bereiche unterscheiden:
+- **Vermögen:** Konten, Sparbücher, Wertpapiere, Immobilien, Autos, private Vorsorge
+- **Schulden:** Kredite, Überziehungsrahmen, Leasing, Bürgschaften
+- **Laufende Verträge:** Miete, Versicherungen, Energie, Daueraufträge
+- **Einkommen:** deines und, soweit bekannt, das des anderen
+- **Herkunft:** was jemand mitgebracht, geerbt oder geschenkt bekommen hat
 
-- **Vermögen**: Konten, Sparbücher, Bausparverträge, Wertpapiere, Immobilien, Fahrzeuge, wertvoller Hausrat, private Vorsorge,
-- **Verbindlichkeiten**: Kredite, Überziehungsrahmen, Leasing, Bürgschaften, offene Rechnungen,
-- **Laufende Verträge**: Miete oder Betriebskosten, Versicherungen, Energie, Telekommunikation, Daueraufträge,
-- **Einkommen**: eigene Einkünfte und, soweit bekannt, die des anderen, weil sie für den Unterhalt wichtig sind,
-- **Herkunft**: was jemand in die Ehe mitgebracht, geerbt oder geschenkt bekommen hat.
+Wichtig ist auch, auf wen etwas läuft und wer haftet.
 
-Zu jedem Punkt ist auch wichtig, auf wessen Namen er läuft und wer dafür haftet. Wie genau du diese Aufstellung strukturierst und welche Belege du dafür brauchst, ist der Kern des Mitgliedermoduls.
+## Was darfst du mit dem Geld tun?
 
-## Was darf ich vor der Trennung mit dem Geld tun?
+**Ein eigenes Konto für dein Einkommen ist in aller Regel sinnvoll und erlaubt.** Laufende Ausgaben vom gemeinsamen Konto zu zahlen, ist ebenfalls in Ordnung.
 
-Während aufrechter Ehe darfst du über dein eigenes Konto verfügen und für laufende Ausgaben Geld vom gemeinsamen Konto verwenden. Ein eigenes Konto auf deinen Namen einzurichten, auf das künftig dein Einkommen fließt, ist in aller Regel sinnvoll und rechtlich unproblematisch.
+Vorsicht bei großen Beträgen. Wer kurz vor der Trennung ohne Zustimmung Ersparnisse wegnimmt, gewinnt meist nichts. Der Wert wird trotzdem eingerechnet. Mehr dazu unter [Konten, Ersparnisse und Sparbücher](@ersparnisse-konten-scheidung).
 
-Vorsicht ist bei größeren Bewegungen geboten. Das Ehegesetz sieht vor, dass Vermögen, das ein Ehegatte in den letzten zwei Jahren vor Aufhebung der Lebensgemeinschaft ohne Zustimmung des anderen in einer Weise verringert hat, die den bisherigen Lebensverhältnissen widerspricht, trotzdem in die Aufteilung eingerechnet wird. Wer also kurz vor der Trennung Sparbücher auflöst oder das gemeinsame Konto leerräumt, gewinnt dadurch in der Regel nichts, verschärft aber den Konflikt. Mehr dazu unter [Konten, Ersparnisse und Sparbücher](@ersparnisse-konten-scheidung).
+Gemeinsame Kredite und Verträge laufen einfach weiter. Gegenüber der Bank bleibt ihr beide verpflichtet. Klärt deshalb schriftlich, wer bis zur Aufteilung welche Raten zahlt. Mehr unter [Wer zahlt die Schulden nach der Scheidung?](@schulden-scheidung).
 
-## Was passiert mit Krediten und gemeinsamen Verträgen?
-
-Gemeinsame Kreditverträge, Leasingverträge oder Mietverträge laufen bei einer Trennung einfach weiter. Gegenüber Bank oder Vermieter bleiben beide verpflichtet, die Trennung ändert daran nichts. Wenn Raten ausbleiben, betrifft das beide. Deshalb ist es wichtig, früh zu klären, wer in der Übergangszeit welche Zahlungen übernimmt, und das schriftlich festzuhalten. Einen Überblick über die Haftung gibt [Wer zahlt die Schulden nach der Scheidung?](@schulden-scheidung).
-
-Auch Bezugsberechtigungen in Lebensversicherungen, Vollmachten für Konten oder gemeinsame Kreditkarten sollten in den Blick genommen werden. Was davon du jetzt ändern solltest und was besser erst später, hängt vom Einzelfall ab.
-
-## Wie hängt das mit dem Unterhalt zusammen?
-
-Schon während der Trennung können Unterhaltsansprüche bestehen, für die Kinder und unter Umständen auch für einen Ehegatten. Wer die eigenen Fixkosten und die Einkommensverhältnisse kennt, kann besser einschätzen, wie es finanziell weitergeht, und vermeidet Engpässe. Mehr dazu unter [Unterhalt während der Trennung](@unterhalt-waehrend-trennung). Einen breiteren Überblick über die Vorbereitung bietet [Scheidung vorbereiten: Was solltest du vorher klären?](@scheidung-vorbereiten-checkliste).
-
-## Worauf es in der Praxis ankommt
-
-Die häufigsten Fehler passieren in den ersten Wochen nach der Trennungsentscheidung: Unterlagen werden nicht gesichert, Geld wird hektisch bewegt, mündliche Absprachen über Kreditraten bleiben ungeklärt, oder man unterschreibt im Streit etwas bei der Bank. Wichtig ist, ruhig und systematisch vorzugehen. Im Mitgliedermodul findest du eine Vorlage für die Vermögensaufstellung, eine ausführliche Unterlagen-Checkliste und die typischen Fehler mit Konten, Krediten und Bürgschaften samt Gegenstrategie.
+Einen breiteren Überblick gibt [Scheidung vorbereiten: Was solltest du vorher klären?](@scheidung-vorbereiten-checkliste).
 
 ## Häufige Fragen
 
 ### Soll ich vor der Trennung ein eigenes Konto eröffnen?
 
-In aller Regel ja. Ein eigenes Konto sichert deine Handlungsfähigkeit, etwa damit dein Gehalt nicht auf einem Konto landet, über das der andere allein verfügen kann.
+In aller Regel ja. So landet dein Gehalt nicht auf einem Konto, über das der andere allein verfügen kann.
 
 ### Darf ich Kontoauszüge und Unterlagen kopieren?
 
-Unterlagen, die dich selbst oder gemeinsame Konten und Verträge betreffen, darfst du in der Regel einsehen und kopieren. Bei privaten Unterlagen des anderen ist Zurückhaltung geboten, weil hier Rechte des anderen verletzt werden können.
+Unterlagen zu dir und zu gemeinsamen Konten und Verträgen in der Regel schon. Bei privaten Unterlagen des anderen sei zurückhaltend.
 
-### Muss ich mein Gehalt während der Trennung weiter auf das gemeinsame Konto zahlen?
+### Muss ich mein Gehalt weiter auf das gemeinsame Konto zahlen?
 
-Eine gesetzliche Pflicht, ein bestimmtes Konto zu verwenden, gibt es nicht. Deine Unterhaltspflichten gegenüber Kindern und unter Umständen gegenüber dem Ehegatten bestehen aber weiter und müssen erfüllt werden.
+Dazu gibt es keine Pflicht. Deine Unterhaltspflichten bestehen aber weiter.
