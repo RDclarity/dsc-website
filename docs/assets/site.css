@@ -442,3 +442,29 @@ h3 { font-size: 1.2rem; }
 .consent { display: flex; flex-direction: column; gap: 10px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* Mitgliederbereich: Wochen-Freischaltung, Reihenfolge, Fragen */
+.module-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.week-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .74rem; font-weight: 600; color: var(--accent-ink); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
+.week-badge .i { width: 14px; height: 14px; }
+.dash-module.is-locked { opacity: .7; }
+.next-card { display: flex; align-items: center; gap: 14px; padding: 18px 22px; margin-bottom: 18px; border-radius: var(--radius); background: var(--primary); color: #fff; box-shadow: var(--shadow); transition: background .2s; }
+.next-card:hover { background: var(--primary-ink); }
+.next-card .i { width: 32px; height: 32px; }
+.next-card small { display: block; font-size: .78rem; opacity: .8; }
+.next-card strong { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; }
+.unlock-hint { font-size: .88rem; color: var(--muted); margin: 0 0 20px; }
+.ask-box { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 36px; padding: 20px 22px; border-radius: var(--radius); background: var(--primary-soft); }
+.ask-box > .i { width: 28px; height: 28px; color: var(--primary); }
+.ask-box div { flex: 1; min-width: 200px; }
+.ask-box p { font-size: .9rem; color: var(--ink-2); margin: 2px 0 0; }
+.q-list { display: flex; flex-direction: column; gap: 14px; }
+.q-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; }
+.q-item.q-open { border-left: 4px solid var(--accent); }
+.q-meta { font-size: .8rem; color: var(--muted); }
+.q-question { color: var(--ink); }
+.q-answer { background: var(--surface-2); border-radius: 12px; padding: 14px 16px; }
+.q-answer strong { font-size: .82rem; color: var(--primary); }
+.q-answer p { margin-top: 4px; color: var(--ink-2); }
+.q-item textarea, .form-card textarea, .form-card select { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--line-strong); background: var(--surface-2); }
+.module-week { font-size: .74rem; font-weight: 600; color: var(--muted); }

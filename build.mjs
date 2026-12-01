@@ -18,6 +18,7 @@ const BACKEND_CONTENT = process.env.DSC_BACKEND_CONTENT
   || path.join(ROOT, '..', 'DSC-Members-Backend', 'content');
 
 const SITE = {
+  questions: 6,
   name: 'DSC – Die Scheidungscommunity',
   short: 'DSC',
   url: (process.env.SITE_URL || 'https://rdclarity.github.io/dsc-website').replace(/\/$/, ''),
@@ -502,7 +503,7 @@ ${ctaBand(r)}`;
 function outlineHtml(r, { compact = false } = {}) {
   if (!outline.length) return '';
   return `<div class="module-grid${compact ? ' module-grid-compact' : ''}">${outline.map((m, i) => `<details class="module-card"${i === 0 && !compact ? ' open' : ''}>
-  <summary><span class="module-no">Modul ${i + 1}</span><span class="module-title">${esc(m.title)}</span><span class="module-count">${m.lessons.length} Lektionen</span></summary>
+  <summary><span class="module-no">Woche ${i + 1}</span><span class="module-title">${esc(m.title)}</span><span class="module-count">${m.lessons.length} Lektionen</span></summary>
   <p>${esc(m.description || '')}</p>
   <ol>${m.lessons.map((l) => `<li>${icon('play')}<span>${esc(l.title)}</span>${l.duration ? `<em>${l.duration} Min.</em>` : ''}</li>`).join('')}</ol>
 </details>`).join('')}</div>`;
@@ -514,8 +515,9 @@ function priceCard(r) {
   <div class="price"><strong>${euro(SITE.price)}</strong><span>/ Monat</span></div>
   <p class="price-sub">Mindestens ${SITE.minMonths} Monate (${euro(MIN_TOTAL)} gesamt). Danach monatlich kündbar. Inkl. USt.</p>
   <ul class="check-list">
-    <li>${icon('check')}Videos zu allen Themen</li>
-    <li>${icon('check')}${outline.length || 8} Module, Schritt für Schritt</li>
+    <li>${icon('check')}Jede Woche ein neues Modul</li>
+    <li>${icon('check')}Videos zu allen Themen, Schritt für Schritt</li>
+    <li>${icon('check')}${SITE.questions} Fragen pro Monat an unsere Spezialist:innen</li>
     <li>${icon('check')}Checklisten und fertige Sätze</li>
     <li>${icon('check')}Vorbereitung auf Gericht und Gespräche</li>
     <li>${icon('check')}Laufend neue Inhalte</li>
@@ -529,15 +531,17 @@ function buildMembership() {
   const p = 'mitgliedschaft/';
   const r = relRoot(p);
   const faq = [
-    ['Was bekomme ich?', 'Videos und einfache Anleitungen zu allen Themen: Scheidung, Kinder, Obsorge, Kontaktrecht, Unterhalt, Vermögen und Gericht. Dazu Checklisten und Sätze, die du direkt verwenden kannst.'],
+    ['Was bekomme ich?', `Videos und einfache Anleitungen zu allen Themen: Scheidung, Kinder, Obsorge, Kontaktrecht, Unterhalt, Vermögen und Gericht. Dazu Checklisten, Sätze zum direkten Verwenden und ${SITE.questions} Fragen pro Monat an unsere Spezialist:innen.`],
     ['Was kostet das?', `${euro(SITE.price)} pro Monat. Du bleibst mindestens ${SITE.minMonths} Monate dabei. Danach kannst du jeden Monat kündigen.`],
+    ['Bekomme ich alles sofort?', 'Nein, Schritt für Schritt. Jede Woche wird ein neues Modul freigeschaltet. Die Videos öffnen sich der Reihe nach, sobald du die vorherigen gesehen hast. So bist du nie überfordert.'],
+    ['Kann ich persönliche Fragen stellen?', `Ja. Jeden Monat kannst du ${SITE.questions} Fragen an unsere Spezialist:innen stellen – zum Beispiel, wie du in deinem Fall weitermachen sollst. Du bekommst eine Orientierung im Mitgliederbereich. Das ist keine Rechtsberatung.`],
     ['Warum mindestens 3 Monate?', 'Eine Scheidung dauert meist mehrere Monate. Wir begleiten dich durch die ganze Zeit.'],
     ['Wie kündige ich?', 'Mit einem Klick unter „Mein Konto“. Die Kündigung gilt frühestens nach 3 Monaten.'],
     ['Ist das eine Rechtsberatung?', 'Nein. Wir zeigen dir, wie du vorgehst. Für deinen konkreten Fall brauchst du eine Anwältin oder einen Anwalt.'],
     ['Erfährt jemand davon?', 'Nein. Alles bleibt vertraulich. Auch der andere Elternteil erfährt nichts.'],
   ];
   const ld = [
-    { '@context': 'https://schema.org', '@type': 'Product', name: 'DSC Mitgliedschaft', description: 'Mitgliederbereich mit Videos, Lektionen, Checklisten und Formulierungshilfen zu Scheidung, Obsorge, Kontaktrecht, Unterhalt und Vermögensaufteilung in Österreich.',
+    { '@context': 'https://schema.org', '@type': 'Product', name: 'DSC Mitgliedschaft', description: `Mitgliederbereich mit wöchentlich freigeschalteten Videos und Lektionen zu Scheidung, Obsorge, Kontaktrecht, Unterhalt und Vermögensaufteilung in Österreich, inklusive ${SITE.questions} Fragen pro Monat an Spezialist:innen.`,
       brand: { '@type': 'Brand', name: 'DSC – Die Scheidungscommunity' },
       offers: { '@type': 'Offer', price: String(SITE.price), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: abs(p),
         priceSpecification: { '@type': 'UnitPriceSpecification', price: String(SITE.price), priceCurrency: 'EUR', unitCode: 'MON', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } } } },
@@ -553,6 +557,8 @@ function buildMembership() {
         <li>${icon('play')}Videos zu jedem Thema – von der Trennung bis zum Obsorgeverfahren</li>
         <li>${icon('list')}Checklisten und Vorlagen für jede Phase</li>
         <li>${icon('chat')}Formulierungshilfen für Ex-Partner, Familiengerichtshilfe und Gericht</li>
+        <li>${icon('calendar')}Jede Woche ein neues Modul – in der richtigen Reihenfolge</li>
+        <li>${icon('chat')}${SITE.questions} persönliche Fragen pro Monat an unsere Spezialist:innen</li>
       </ul>
     </div>
     ${priceCard(r)}
@@ -562,8 +568,8 @@ function buildMembership() {
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Inhalte</span>
-      <h2>${outline.length || 8} Module, die dich durch jede Phase führen</h2>
-      <p class="lede">Vom ersten Gedanken bis zum Gerichtstermin. Jede Lektion: Video, kurze Erklärung, Checkliste.</p>
+      <h2>${outline.length || 8} Wochen, die dich durch jede Phase führen</h2>
+      <p class="lede">Jede Woche wird ein neues Modul freigeschaltet. Die Videos schaust du der Reihe nach: Das nächste öffnet sich, wenn du das vorherige gesehen hast.</p>
     </div>
     ${outlineHtml(r)}
   </div>
@@ -588,6 +594,7 @@ function buildMembership() {
         <li>${icon('check')}Formulierungen für schwierige Gespräche und Nachrichten</li>
         <li>${icon('check')}Checklisten, Elternplan- und Dokumentationsvorlagen</li>
         <li>${icon('check')}Typische Fehler – und wie du sie vermeidest</li>
+        <li>${icon('check')}${SITE.questions} Fragen pro Monat: Wie geht es bei dir weiter?</li>
       </ul>
     </div>
   </div>
@@ -696,7 +703,7 @@ function buildHome() {
     <div class="section-head">
       <span class="eyebrow">Mitgliederbereich</span>
       <h2>Im Mitgliederbereich lernst du, wie du durchkommst.</h2>
-      <p class="lede">Videos und einfache Anleitungen zu allen Themen. Mit Checklisten und Sätzen, die du direkt verwenden kannst.</p>
+      <p class="lede">Jede Woche ein neues Modul mit Videos und einfachen Anleitungen. Dazu ${SITE.questions} Fragen pro Monat an unsere Spezialist:innen, wie es bei dir weitergeht.</p>
     </div>
     <div class="member-split">
       ${outlineHtml(r, { compact: true })}
@@ -805,7 +812,7 @@ function buildLegal() {
     const description = m ? m[2] : '';
     const inner = (m ? raw.slice(m[0].length) : raw)
       .replace(/\{\{price\}\}/g, euro(SITE.price)).replace(/\{\{min_months\}\}/g, String(SITE.minMonths))
-      .replace(/\{\{min_total\}\}/g, euro(MIN_TOTAL)).replace(/\{\{email\}\}/g, SITE.email).replace(/\{\{operator\}\}/g, SITE.operator);
+      .replace(/\{\{min_total\}\}/g, euro(MIN_TOTAL)).replace(/\{\{questions\}\}/g, String(SITE.questions)).replace(/\{\{email\}\}/g, SITE.email).replace(/\{\{operator\}\}/g, SITE.operator);
     const p = `${name}/`;
     const body = `<section class="page-hero"><div class="wrap narrow"><h1>${esc(title)}</h1></div></section>
 <section class="section-tight"><div class="wrap narrow prose legal">${inner}</div></section>`;
