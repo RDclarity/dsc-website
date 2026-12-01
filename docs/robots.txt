@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mitglieder/
+
+Sitemap: https://rdclarity.github.io/dsc-website/sitemap.xml

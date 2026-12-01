@@ -1,41 +1,34 @@
-# DSC – Die Scheidungscommunity
+# DSC – Die Scheidungscommunity (öffentliche Website)
 
-Statische One-Page-Website für die Scheidungscommunity: Begleitung vor und
-während der Scheidung sowie im Obsorgeverfahren per 1:1 Video-Calls,
-Zoom-Beratung und Videos.
+Statische Website mit 99 SEO-Wissensseiten zu Scheidung, Obsorge, Kontaktrecht, Unterhalt
+und Vermögen (österreichisches Recht) sowie der Oberfläche des Mitgliederbereichs.
+Gehostet über GitHub Pages aus dem Ordner `docs/`.
 
-## Struktur
+**Wichtig:** Die bezahlten Lektionen liegen NICHT hier, sondern im privaten Ordner
+`../DSC-Members-Backend` (Supabase-Datenbank, nur für aktive Mitglieder lesbar).
 
-- `index.html` — die gesamte Seite (Markup, Styles und Script in einer Datei).
-- `impressum.html`, `datenschutz.html` — rechtliche Seiten (enthalten Platzhalter,
-  müssen vor Veröffentlichung ausgefüllt und geprüft werden).
-- `contact-form.js` — sendet die Terminanfrage aus dem Kontaktformular direkt an
-  die `dsc-lead-intake` Edge Function im HRD-Dashboard-Supabase-Projekt, wo sie
-  als CRM-Lead unter der Marke „dsc" landet (Vertraulichkeit siehe
-  `datenschutz.html`).
+## Aufbau
 
-## CRM-Anbindung (HRD-Dashboard)
+- `src/content/<thema>/<slug>.md` – Wissensseiten (Format: `src/content/README.md`,
+  Seitenliste: `src/content/INVENTORY.md`)
+- `src/pages/` – Impressum, Datenschutz, AGB
+- `src/static/assets/` – Design (`site.css`), Skripte, Mitgliederbereich (`members.js`,
+  `members-config.js`), Kontaktformular → HRD-CRM (`contact-form.js`)
+- `build.mjs` – erzeugt `docs/` inkl. `sitemap.xml`, `robots.txt`, `llms.txt`,
+  `llms-full.txt` (für KI-Suchen), Suchindex und strukturierte Daten (Article, FAQPage,
+  BreadcrumbList, Product)
 
-Diese Website hat kein eigenes Backend. Anfragen gehen direkt an die
-`dsc-lead-intake` Edge Function im `HRD-Dashboard`-Repo (siehe dort
-`supabase/functions/dsc-lead-intake/` und Migration `0020_dsc_company_and_situation.sql`).
-Damit das live funktioniert, muss im HRD-Dashboard-Supabase-Projekt einmalig:
+## Befehle
 
-1. `supabase db push` — wendet Migration 0020 an (legt die Marke „dsc" an,
-   ergänzt das `situation`-Feld auf `crm_leads`).
-2. `supabase functions deploy dsc-lead-intake` — deployt die neue Function.
+```bash
+node build.mjs          # baut nach docs/
+node serve.mjs          # Vorschau auf http://localhost:8125/
+```
 
-Beides ist noch nicht ausgeführt worden.
+Nach Domainumzug: `SITE_URL=https://dsccommunity.at node build.mjs`.
 
-## Noch offen (Platzhalter im Code)
+## Mitgliedschaft
 
-- Impressum: Unternehmensdaten, Kontakt, Gewerbeberechtigung.
-- Datenschutz: Verantwortlicher, Hosting-Anbieter, finale rechtliche Prüfung.
-- Über uns: Foto, Name, Qualifikation, Bio.
-- Preise: konkrete Beträge.
-- Kontakt: E-Mail-Adresse und Telefonnummer im Kontaktbereich.
-
-## Deploying
-
-Kann wie die anderen Projekte z. B. über GitHub Pages ausgeliefert werden:
-Repo anlegen, `main`-Branch als Pages-Quelle setzen.
+249 € / Monat, Mindestlaufzeit 3 Monate. Preis in `build.mjs` (`SITE.price`, `SITE.minMonths`).
+Solange `members-config.js` Platzhalter enthält, läuft der Mitgliederbereich im Vorschau-Modus.
+Einrichtung von Supabase und Stripe: siehe `../DSC-Members-Backend/README.md`.
